@@ -5032,6 +5032,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #hero.has-nyfv + *, #deals { margin-top:-1px; }
   #hero.has-nyfv { z-index:0; }
 }
+/* 12/22 切る位置が市松の始まり（2045px）と重なって黄色い線が出た→2000pxで切る・ロゴをさらに大きく */
+@media (max-width:640px) {
+  #hero.has-nyfv .nyfv picture, #hero.has-nyfv .nyfv img { aspect-ratio:1500 / 2000 !important; }
+  .site-header .header-inner { height:64px !important;padding-left:16px !important; }
+  .site-header .header-logo img { width:192px !important; }
+}
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
