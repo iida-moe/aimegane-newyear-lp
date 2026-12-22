@@ -5054,6 +5054,39 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:640px) {
   #hero.has-nyfv .nyfv picture, #hero.has-nyfv .nyfv img { aspect-ratio:1500 / 1800 !important;object-position:center 21.28% !important; }
 }
+/* ══ 12/22 スマホの文字を全体に一回り大きく（とくに下の追従CTA） ══ */
+@media (max-width:640px) {
+  .float-cta .fct-sp, .float-cta .fct-sp strong { font-size:16px !important; }
+  .float-cta .float-cta-btn { font-size:16px !important;padding:13px 18px !important;min-height:48px;display:inline-flex;align-items:center;justify-content:center; }
+  #deals .ny-happy li { font-size:17px !important; }
+  #deals .ny-happy-ttl { font-size:21px !important; }
+  #deals .ny-happy-note { font-size:15px !important;line-height:1.65 !important; }
+  #deals .ny-nolose { font-size:14px !important; }
+  #deals .prize-list li:nth-child(n+2) .prize-amount small:first-child { font-size:15px !important; }
+  #deals .prize-list li:nth-child(n+2) .prize-amount small:last-child { font-size:16px !important; }
+  #deals .prize-list li:nth-child(n+2) .prize-rank { font-size:19px !important; }
+  #deals .ny-dm-msg { font-size:19px !important;line-height:1.6 !important; }
+  #deals .ny-dm-msg b { font-size:23px !important; }
+  #deals .ny-dm-pre { font-size:15px !important; }
+  #deals .ny-dm-go { font-size:16px !important; }
+}
+/* 12/22 360pxで文字がボタンの下にもぐる・折り返しがくずれる→追従CTAは2行・せまい画面は少しだけ縮める */
+@media (max-width:640px) {
+  .float-cta .float-cta-inner { display:flex !important;align-items:center;justify-content:space-between;gap:10px; }
+  .float-cta .float-cta-right { flex:1 1 auto;min-width:0;line-height:1.3 !important;text-align:left; }
+  .float-cta .fct-sp { font-size:14px !important;font-weight:700 !important; }
+  .float-cta .fct-sp strong { display:block;font-size:18px !important;font-weight:900 !important;white-space:nowrap; }
+  .float-cta .float-cta-left { flex:0 0 auto; }
+  .float-cta .float-cta-btn { white-space:nowrap; }
+  #deals .prize-row:not(.prize-row-1st) .prize-amount small:first-child { font-size:16px !important; }
+  #deals .prize-row:not(.prize-row-1st) .prize-amount small:last-child { font-size:16px !important; }
+  #deals .ny-happy li { font-size:clamp(15px,4.4vw,17px) !important;white-space:nowrap; }
+  #deals .ny-happy li br + * , #deals .ny-happy li { }
+  #deals .ny-happy-ttl { white-space:nowrap; }
+  #deals .ny-happy-note { font-size:clamp(14px,3.9vw,15px) !important; }
+}
+@media (max-width:640px) { #deals .ny-happy li { font-size:clamp(14px,4.1vw,17px) !important; } }
+@media (max-width:340px) { #deals .ny-happy li { white-space:normal; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
