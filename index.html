@@ -5010,6 +5010,28 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 }
 /* 12/22 スマホで見出しの右の椿が2行目に落ちる→1行におさめる */
 @media (max-width:640px) { #deals h2.st { white-space:nowrap;font-size:min(26px,6.6vw) !important; } #deals { padding-top:24px !important; } }
+/* ══ 12/22 スマホのヘッダー：ロゴを大きく・WEB予約ボタンをやめて三本線のメニューに ══ */
+.nav-toggle { display:none; }
+@media (max-width:640px) {
+  .site-header .header-inner { height:60px !important;padding:0 8px 0 18px !important; }
+  .site-header .header-logo img { width:158px !important; }
+  .nav-toggle { display:flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;width:48px;height:48px;padding:0;margin:0;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent; }
+  .nav-toggle span { display:block;width:26px;height:2.5px;border-radius:2px;background:#3A1F0F;transition:transform .25s ease,opacity .2s ease; }
+  .nav-open .nav-toggle span:nth-child(1) { transform:translateY(8.5px) rotate(45deg); }
+  .nav-open .nav-toggle span:nth-child(2) { opacity:0; }
+  .nav-open .nav-toggle span:nth-child(3) { transform:translateY(-8.5px) rotate(-45deg); }
+  .site-header .header-nav { position:absolute;top:100%;left:0;right:0;display:flex !important;flex-direction:column;align-items:stretch;gap:0 !important;padding:6px 24px 22px;background:#FFFCF6;border-top:1px solid #E4D6BF;box-shadow:0 12px 24px rgba(58,31,15,.12);font-size:16px !important;visibility:hidden;opacity:0;transform:translateY(-6px);transition:opacity .2s ease,transform .2s ease,visibility 0s linear .2s; }
+  .nav-open .header-nav { visibility:visible;opacity:1;transform:none;transition:opacity .2s ease,transform .2s ease; }
+  .site-header .header-nav a:not(.header-cta) { display:block !important;padding:15px 4px;border-bottom:1px solid #EFE4D2;color:#3A1F0F;font-weight:700;font-size:16px; }
+  .site-header .header-nav a.header-cta { display:block;margin-top:18px;padding:15px 12px !important;text-align:center;font-size:16px !important;border-radius:6px !important;box-shadow:none !important; }
+}
+/* 12/22 画像→赤、FV→クーポン内容の境目に細い線が出ることがある→1pxずつ重ねる */
+@media (max-width:640px) {
+  #hero.has-nyfv .nyfv picture { margin-bottom:-1px; }
+  #hero.has-nyfv .nyfv-sp-btn { z-index:1; }
+  #hero.has-nyfv + *, #deals { margin-top:-1px; }
+  #hero.has-nyfv { z-index:0; }
+}
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5091,7 +5113,8 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.
     <a href="https://www.aimegane.com/" target="_blank" rel="noopener" class="header-logo">
       <img src="images/logo/logo-aimegane-header.gif" alt="アイメガネ">
     </a>
-    <nav class="header-nav">
+    <button type="button" class="nav-toggle" aria-label="メニューを開く" aria-expanded="false" aria-controls="header-nav"><span></span><span></span><span></span></button>
+    <nav class="header-nav" id="header-nav">
       <a href="#deals">クーポン内容</a>
       <a href="#price-example">価格例</a>
       <a href="#howto">参加方法</a>
@@ -5459,6 +5482,14 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.
     new MutationObserver(function(){ fix(box); }).observe(box,{childList:true,subtree:true});
   });
 })();
+</script>
+<script>
+/* 12/22 スマホのメニュー（三本線）：開く・閉じる・リンクを押したら閉じる */
+(function(){var b=document.querySelector('.nav-toggle'),h=document.querySelector('.site-header');if(!b||!h)return;
+function set(o){h.classList.toggle('nav-open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'メニューを閉じる':'メニューを開く');}
+b.addEventListener('click',function(){set(!h.classList.contains('nav-open'));});
+h.querySelectorAll('.header-nav a').forEach(function(a){a.addEventListener('click',function(){set(false);});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false);});})();
 </script>
 </body>
 </html>
