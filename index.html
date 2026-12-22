@@ -4981,6 +4981,17 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   .nyfv-sp-btn { display:flex;align-items:center;justify-content:center;gap:10px;position:absolute;left:50%;bottom:7.5%;transform:translateX(-50%);width:84%;max-width:400px;padding:16px 12px 17px;background:#E3231B;color:#fff !important;border-radius:6px;font-family:'Noto Sans JP',sans-serif;font-weight:900;font-size:18px;letter-spacing:.06em;text-decoration:none;white-space:nowrap;box-shadow:0 4px 14px rgba(120,40,0,.18); }
   .nyfv-sp-btn::after { content:'';width:8px;height:8px;border-right:2.5px solid #fff;border-bottom:2.5px solid #fff;transform:rotate(-45deg); }
 }
+/* 12/22 開催期間：年は日付の左はしにそろえる・〜は数字のたての真ん中・（曜日）は濃く */
+#period .period-date-value { display:flex !important;justify-content:center;align-items:flex-end; }
+#period .date-part { display:block !important;text-align:left !important;min-width:0 !important; }
+#period .period-yr { display:block !important;text-align:left;opacity:1 !important;color:var(--ink-mid) !important;font-weight:700 !important;margin-bottom:0 !important;padding-left:.08em; }
+#period .period-date-value .dow-paren { color:var(--ink) !important;opacity:1 !important;font-weight:700 !important;margin-left:.1em !important; }
+#period .period-date-value .period-date-sep { vertical-align:0 !important;top:0 !important;align-self:flex-end;margin:0 .45em .32em !important;line-height:1 !important; }
+#period .period-date-col + .period-date-col .period-date-value { display:block !important;text-align:center; }
+#period .period-date-col + .period-date-col .period-yr { text-align:center; }
+#period .period-date-until { color:var(--ink) !important; }
+#period .period-date-col + .period-date-col .period-date-value { display:flex !important;justify-content:center; }
+#period .period-date-col + .period-date-col .period-yr { text-align:left !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5317,7 +5328,7 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.
         </div>
         <div class="period-date-col">
           <p class="period-date-label">クーポン有効期限</p>
-          <p class="period-date-value" style="white-space:nowrap;"><small class="period-yr">2027年</small>2/19<span class="dow-paren">（金）</span><span class="period-date-until">まで</span></p>
+          <p class="period-date-value" style="white-space:nowrap;"><span class="date-part"><small class="period-yr">2027年</small>2/19<span class="dow-paren">（金）</span><span class="period-date-until">まで</span></span></p>
         </div>
       </div>
       <div class="period-info">
