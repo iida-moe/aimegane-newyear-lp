@@ -5089,6 +5089,22 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:340px) { #deals .ny-happy li { white-space:normal; } }
 /* 12/22 追従CTAのうしろの文字が透ける→背景をベタに */
 .float-cta { background:#FFFCF6 !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border-top:1px solid #E4D6BF; }
+/* ══ 12/22 スマホ：写真は横長3:2で全体を見せる／セット価格のアイコンを本文と同じ濃い茶に／※は1文ずつ自然に折り返す／追加料金0円の上を詰める ══ */
+@media (max-width:640px) {
+  #price-example .pex-one-photo { height:auto !important;aspect-ratio:3 / 2; }
+  #price-example .pex-one-photo img { width:100% !important;height:100% !important;object-fit:cover !important;object-position:center !important; }
+  #price-example .ne-notes { display:block !important;max-width:320px;margin:0 auto !important; }
+  #price-example .ne-notes li { font-size:14px !important;line-height:1.65 !important;letter-spacing:.02em; }
+  #price-example .ne-notes li + li { margin-top:6px; }
+  #price-example .neb .neb-mizuhiki { margin:22px 0 16px !important; }
+  #price-example .neb .neb-sarani { margin-bottom:8px !important; }
+  #price-example .neb .ne-head { margin-bottom:0 !important; }
+  #price-example .neb .ne-zero { display:flex !important;justify-content:center;align-items:baseline;gap:4px;margin:-2px 0 12px !important;line-height:1 !important; }
+  #price-example .neb .ne-zero-num { line-height:1 !important; }
+}
+#price-example .ne-icon { filter:brightness(0) saturate(100%) invert(12%) sepia(30%) saturate(2600%) hue-rotate(352deg) brightness(92%) !important;opacity:1 !important; }
+@media (max-width:640px) { #price-example .ne-notes li { font-size:clamp(13px,3.6vw,14px) !important;letter-spacing:0 !important;white-space:nowrap; } }
+@media (max-width:340px) { #price-example .ne-notes li { white-space:normal; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5316,8 +5332,8 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.
         <span class="neb-set">セット<br>価格</span>
       </div>
       <ul class="ne-notes">
-        <li>標準レンズは遠用・近用・遠近・中近・近々・アシストすべて対象</li>
-        <li>超薄型・コーティング・<br class="br-sp">レンズのグレード変更等は別途料金</li>
+        <li>標準レンズは遠用・近用・遠近・中近・<br class="br-sp">近々・アシストすべて対象</li>
+        <li>超薄型・コーティング・レンズの<br class="br-sp">グレード変更等は別途料金</li>
       </ul>
       <div class="neb-mizuhiki" aria-hidden="true"><span></span><span class="ne-fl"></span><span></span></div>
       <p class="neb-sarani">さらに</p>
