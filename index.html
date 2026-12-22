@@ -5087,6 +5087,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 }
 @media (max-width:640px) { #deals .ny-happy li { font-size:clamp(14px,4.1vw,17px) !important; } }
 @media (max-width:340px) { #deals .ny-happy li { white-space:normal; } }
+/* 12/22 追従CTAのうしろの文字が透ける→背景をベタに */
+.float-cta { background:#FFFCF6 !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;border-top:1px solid #E4D6BF; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
