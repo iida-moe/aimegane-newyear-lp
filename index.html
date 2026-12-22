@@ -4992,6 +4992,14 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #period .period-date-until { color:var(--ink) !important; }
 #period .period-date-col + .period-date-col .period-date-value { display:flex !important;justify-content:center; }
 #period .period-date-col + .period-date-col .period-yr { text-align:left !important; }
+#period .period-date-col + .period-date-col .period-date-value { display:flex !important;justify-content:center; }
+#period .period-date-col + .period-date-col .period-yr { text-align:left !important; }
+/* 12/22 全角カッコのすき間を詰める（日付と（月）が離れて見えた）・〜は左右のすき間を同じに・数字の字間を少し広げる */
+#period .date-part { letter-spacing:.03em; }
+#period .period-yr, #period .period-date-value .dow-paren, #period .period-date-until { letter-spacing:0 !important; }
+#period .period-date-value .dow-paren { font-feature-settings:"palt";margin-left:.15em !important; }
+#period .period-date-value .period-date-sep { margin:0 .45em .32em !important; }
+#period .period-date-until { margin-left:.3em !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
