@@ -5124,6 +5124,34 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   .float-cta .fct-sp strong { font-size:clamp(17px,5.3vw,22px) !important; }
   .float-cta .float-cta-btn { padding:15px 16px !important; }
 }
+/* ══ 12/22 背景：白と落ち着いたベージュをはっきり交互に（価格例=白／トリプル=ベージュの帯／参加方法=白／概要=ベージュ／店舗=白） ══ */
+#price-example { background:#fff !important; }
+/* トリプルのカードは白のまま、うしろに画面幅いっぱいのベージュの帯（::before） */
+#price-example .pex-inner { isolation:isolate; }
+#price-example #triple { position:relative;margin-top:120px !important;margin-bottom:64px !important; }
+#price-example #triple::before { content:'';position:absolute;z-index:-1;top:-64px;bottom:-64px;left:50%;width:100vw;transform:translateX(-50%);background:#F6EFE4;pointer-events:none; }
+@media (max-width:640px) { #price-example #triple { margin-top:88px !important;margin-bottom:44px !important; } #price-example #triple::before { top:-44px;bottom:-44px; } }
+#price-example { padding-bottom:0 !important; }
+#howto { background:#fff !important; }
+#period { background:#F6EFE4 !important; }
+#shop-search { background:#fff !important; }
+
+
+/* ══ 12/22 概要の※：項目ごとにまとめる（対象／スロット／クーポン／併用・注意） ══ */
+#period .pi { margin:0;padding:0;text-align:left;border-top:1px solid #E4D6BF; }
+#period .pi-row { display:grid;grid-template-columns:8.5em 1fr;gap:0 20px;padding:18px 4px;border-bottom:1px solid #E4D6BF; }
+#period .pi dt { font-weight:700;color:#8A6A3A;font-size:15px;line-height:1.7;letter-spacing:.06em; }
+#period .pi dd { margin:0;color:var(--ink);font-size:15px;line-height:1.7; }
+#period .pi dd small { display:block;margin-top:4px;font-size:13px;color:#6f6257; }
+#period .pi ul { list-style:none;margin:0;padding:0; }
+#period .pi li { position:relative;padding-left:1em; }
+#period .pi li + li { margin-top:4px; }
+#period .pi li::before { content:'・';position:absolute;left:-.1em;color:#8A6A3A; }
+@media (max-width:640px) {
+  #period .pi-row { grid-template-columns:1fr;gap:6px;padding:16px 2px; }
+  #period .pi dt { font-size:14px; }
+  #period .pi dd { font-size:15px;line-height:1.65; }
+}
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5464,21 +5492,14 @@ document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.
           <p class="period-date-value" style="white-space:nowrap;"><span class="date-part"><small class="period-yr">2027年</small>2/19<span class="dow-paren">（金）</span><span class="period-date-until">まで</span></span></p>
         </div>
       </div>
-      <div class="period-info">
-        <p class="period-target-line"><strong>対象：</strong>メガネ・サングラス・<br class="br-sp">コンタクト・補聴器・アクセサリー</p>
-        <ul class="period-notes">
-          <li>スロットはご来店時にお一人様1回</li>
-          <li>WEB予約してご来店で2回、<br class="br-sp">さらにLINE会員連携で3回</li>
-          <li>税込11,000円以上で<br class="br-sp">一件につき1枚利用可</li>
-          <li>当たったクーポンから<br class="br-sp">好きな1枚を選べます</li>
-          <li>残りのクーポンは<br class="br-sp">ご家族・ご友人にゆずれます</li>
-          <li>他の特典・割引との併用は1種類まで</li>
-          <li>メガネ下取りキャンペーンとも併用可</li>
-          <li>クーポンは発行店舗でのみ利用可・<br class="br-sp">換金不可</li>
-          <li>一部ご利用いただけない商品があります</li>
-          <li>クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</li>
-        </ul>
-      </div>
+        <div class="period-info">
+          <dl class="pi">
+            <div class="pi-row"><dt>対象</dt><dd>メガネ・サングラス・<br class="br-sp">コンタクト・補聴器・アクセサリー<small>※一部ご利用いただけない商品があります</small></dd></div>
+            <div class="pi-row"><dt>スロット</dt><dd><ul><li>ご来店でお一人様1回</li><li>WEB予約してご来店で2回</li><li>さらにLINE会員連携で3回</li><li>クーポンがなくなり次第、終了</li></ul></dd></div>
+            <div class="pi-row"><dt>クーポン</dt><dd><ul><li>税込11,000円以上で一件につき1枚</li><li>当たった中から好きな1枚を選べます</li><li>残りはご家族・ご友人にゆずれます</li></ul></dd></div>
+            <div class="pi-row"><dt>併用・注意</dt><dd><ul><li>他の特典・割引との併用は1種類まで</li><li>メガネ下取りキャンペーンとも併用可</li><li>発行店舗でのみ利用可・換金不可</li></ul></dd></div>
+          </dl>
+        </div>
     </div>
   </div>
 </section>
