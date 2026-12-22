@@ -5000,6 +5000,16 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #period .period-date-value .dow-paren { font-feature-settings:"palt";margin-left:.15em !important; }
 #period .period-date-value .period-date-sep { margin:0 .45em .32em !important; }
 #period .period-date-until { margin-left:.3em !important; }
+/* 12/22 スマホFV：下の市松模様は切って、赤のまま下のクーポン内容（同じ赤）へつなげる・ボタンは赤の中に黄色で */
+@media (max-width:640px) {
+  #hero.has-nyfv { background:#E62418 !important;padding-bottom:30px !important; }
+  #hero.has-nyfv .nyfv picture, #hero.has-nyfv .nyfv img { aspect-ratio:1500 / 2045 !important;object-fit:cover !important;object-position:center top !important; }
+  .nyfv-sp-btn { position:relative !important;left:auto !important;bottom:auto !important;transform:none !important;margin:6px auto 0;width:calc(100% - 48px) !important;background:#F9C400 !important;color:#3A1F0F !important;box-shadow:none !important; }
+  .nyfv-sp-btn::after { border-color:#3A1F0F !important; }
+  #deals { padding-top:36px !important; }
+}
+/* 12/22 スマホで見出しの右の椿が2行目に落ちる→1行におさめる */
+@media (max-width:640px) { #deals h2.st { white-space:nowrap;font-size:min(26px,6.6vw) !important; } #deals { padding-top:24px !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
