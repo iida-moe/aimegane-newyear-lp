@@ -5177,7 +5177,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   <script>
   // 社内レビュー用パスワードゲート（テスト用ページだけ。本番の index.html には入っていない）
   (function () {
-    var PASSWORD = 'NEWYEAR2027';
+    var PASSWORD = 'newyear2027';
     var STORAGE_KEY = 'newyearpreview_unlocked';
     var gate = document.getElementById('preview-gate');
     var form = document.getElementById('preview-gate-form');
@@ -5193,17 +5193,6 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   })();
   </script>
 
-<div id="pw-gate" style="position:fixed;inset:0;z-index:9999;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;font-family:'Noto Sans JP',sans-serif;">
-  <p style="font-size:14px;color:#555;margin-bottom:16px;">パスワードを入力してください</p>
-  <input id="pw-input" type="password" placeholder="パスワード" style="font-size:16px;padding:12px 20px;border:2px solid #ddd;border-radius:8px;width:280px;text-align:center;">
-  <button onclick="checkPw()" style="margin-top:12px;padding:10px 32px;background:#B81414;color:#fff;border:none;border-radius:8px;font-size:14px;font-weight:700;cursor:pointer;">確認</button>
-  <p id="pw-err" style="color:#c00;font-size:12px;margin-top:8px;display:none;">パスワードが違います</p>
-</div>
-<script>
-function checkPw(){var p=document.getElementById('pw-input').value;if(p==='NEWYEAR2027'){sessionStorage.setItem('ny-auth','1');document.getElementById('pw-gate').style.display='none';}else{document.getElementById('pw-err').style.display='block';}}
-if(sessionStorage.getItem('ny-auth')==='1'||location.protocol==='file:'||location.hostname==='localhost'||location.hostname==='127.0.0.1'){document.getElementById('pw-gate').style.display='none';}
-document.getElementById('pw-input').addEventListener('keydown',function(e){if(e.key==='Enter')checkPw();});
-</script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
