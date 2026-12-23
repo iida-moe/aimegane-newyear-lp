@@ -5311,6 +5311,32 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #fcta .ny-fc-note { font-size:12px !important; }
 }
 #fcta .ny-fc-btn { position:relative; } #fcta .ny-fc-btn::after { content:"" !important;position:absolute;right:24px;top:50%;width:9px !important;height:9px !important;border:solid #3A1F0F !important;border-width:2.5px 2.5px 0 0 !important;background:none !important;transform:translateY(-50%) rotate(45deg) !important;margin:0 !important; }
+/* 12/23 概要のレスポンシブ見直し：線の二重をなくす・PCは項目表を中央にまとめる・スマホは枠の内側に余白・320pxで見出しが折れない */
+#period .period-info { border-top:none !important;padding-top:0 !important;margin-top:24px !important; }
+#period .period-dates + .period-info, #period .period-dates { padding-bottom:0 !important; }
+#period .period-date-label { color:#2B1A14 !important; }
+#period .pi .pi-row:last-child { border-bottom:none !important; }
+@media (min-width:641px) {
+  #period .period-info { max-width:600px;margin-left:auto !important;margin-right:auto !important; }
+  #period .pi-row { grid-template-columns:7.5em 1fr !important; }
+  #period .pi dd { font-size:16px !important; }
+  #period .pi dt { font-size:15px !important; }
+}
+@media (max-width:640px) {
+  #period .period-card { padding-left:24px !important;padding-right:24px !important; }
+  #period .period-info { margin-top:20px !important; }
+}
+@media (max-width:360px) {
+  #period .period-card { padding-left:18px !important;padding-right:18px !important; }
+  .sec > h2.st { white-space:nowrap;font-size:min(26px,7.4vw) !important; }
+}
+#period .period-dates .period-date-col + .period-date-col { border-top-color:#E4D6BF !important; }  /* 12/23 区切り線の色を項目表とそろえる */
+@media (max-width:360px) {
+  #period .period-date-value { zoom:.9; }
+  #period .pi dd, #period .pi dd li { font-size:14px !important; }
+}
+@media (max-width:360px) { #period .pi dd, #period .pi dd li { letter-spacing:0 !important; } }
+@media (max-width:360px) { html body #period .pi dd ul li { font-size:13.5px !important;letter-spacing:-.01em !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
