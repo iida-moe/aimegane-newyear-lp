@@ -39,7 +39,6 @@ const SHOPS = [
   { name:'アイメガネおもちゃのまち西口店', zip:'321', addr:'〒321-0206 栃木県下都賀郡壬生町あけぼの町5-5', web:'https://www.aimegane.com/qualification/7678/', tel:'0282-85-0001', lat:36.47107, lng:139.825802, img:'images/shops/omotya.png' },
   { name:'アイメガネ宇都宮錦店', zip:'321', addr:'〒321-0967 栃木県宇都宮市錦3-9-11', web:'https://www.aimegane.com/qualification/7433/', tel:'028-627-0001', lat:36.574698, lng:139.89493, img:'images/shops/nisiki.png' },
   { name:'アイメガネ今市センショープラザ店', zip:'321', addr:'〒321-2405 栃木県日光市芹沼1448-1', web:'https://www.aimegane.com/qualification/6680/', tel:'0288-23-0001', lat:36.741119, lng:139.70774, img:'images/shops/imaiti.png' },
-  { name:'アイメガネ八千代台ユアエルム店', zip:'276', addr:'〒276-0032 千葉県八千代市八千代台東1-1-10', web:'https://www.aimegane.com/qualification/7365/', tel:'047-485-0001', lat:35.700303, lng:140.073005, img:'images/shops/yatio.png' },
   { name:'アイメガネ古河イオン店', zip:'306', addr:'〒306-0012 茨城県古河市旭町1-2-17', web:'https://www.aimegane.com/qualification/7366/', tel:'0280-33-0001', lat:36.197244, lng:139.716929, img:'images/shops/kogaionn.png' },
   { name:'アイメガネ藤岡店', zip:'375', addr:'〒375-0024 群馬県藤岡市藤岡937-1', web:'https://www.aimegane.com/qualification/7367/', tel:'0274-22-0001', lat:36.253775, lng:139.074382, img:'images/shops/fuzioka.png' },
   { name:'アイメガネ焼津石津店', zip:'425', addr:'〒425-0041 静岡県焼津市石津3-19-16', web:'https://www.aimegane.com/qualification/7369/', tel:'054-656-0001', lat:34.843318, lng:138.31291, img:'images/shops/yaizu.png' },
