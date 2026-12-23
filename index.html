@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="NEW YEARフェア 12/28（月）〜1/24（日）。新春の運試し！ハズレなしスロットで最大5,500円OFFクーポンが当たる。WEB予約でWチャンス、さらにLINE会員連携でトリプルチャンス。メガネ・サングラス・コンタクト・補聴器・アクセサリーが対象。">
+<meta name="description" content="NEW YEARフェア 12/28（月）〜1/24（日）。新春の運試し！ハズレなしスロットで最大5,500円OFFクーポンが当たる。WEB予約でWチャンス、さらにLINEおともだち登録でトリプルチャンス。メガネ・サングラス・コンタクト・補聴器・アクセサリーが対象。">
 <meta name="theme-color" content="#E3231B">
 <meta property="og:title" content="NEW YEARフェア | スロット抽選で最大5,500円OFF">
-<meta property="og:description" content="新春の運試し！ご来店の方全員にハズレなしスロット。WEB予約でWチャンス、さらにLINE会員連携でトリプルチャンス。">
+<meta property="og:description" content="新春の運試し！ご来店の方全員にハズレなしスロット。WEB予約でWチャンス、さらにLINEおともだち登録でトリプルチャンス。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://iida-moe.github.io/aimegane-newyear-lp/">
 <meta property="og:image" content="https://iida-moe.github.io/aimegane-newyear-lp/images/hero/newyear_kv_544_773.png">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NEW YEARフェア | スロット抽選で最大5,500円OFF">
-<meta name="twitter:description" content="新春の運試し！ご来店の方全員にハズレなしスロット。WEB予約でWチャンス、さらにLINE会員連携でトリプルチャンス。">
+<meta name="twitter:description" content="新春の運試し！ご来店の方全員にハズレなしスロット。WEB予約でWチャンス、さらにLINEおともだち登録でトリプルチャンス。">
 <meta name="twitter:image" content="https://iida-moe.github.io/aimegane-newyear-lp/images/hero/newyear_kv_544_773.png">
 <title>NEW YEARフェア | スロット抽選で最大5,500円OFF | アイメガネ</title>
 <link rel="icon" href="images/logo/logo-aimegane.gif" type="image/gif">
@@ -4024,7 +4024,7 @@ footer {
 /* 0を少し下げる（Iさんの画面で浮いて見えた分・12/9） */
 .neb .ne-zero-num { position:relative;top:.1em; }
 
-/* 来店予約でWチャンス・LINE会員連携でトリプルチャンス（12/9） */
+/* 来店予約でWチャンス・LINEおともだち登録でトリプルチャンス（12/9） */
 .ny-chance-title { display:flex;flex-direction:column;align-items:center;gap:2px;margin-bottom:18px; }
 .ny-chance-steps { list-style:none;display:flex;justify-content:center;gap:clamp(8px,1.6vw,16px);margin:0 auto 18px;padding:0;max-width:640px; }
 .ny-chance-step { flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;
@@ -5230,6 +5230,11 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 /* 12/23 トリプル：使い方カードも白＋細い線にそろえる／PCの階段3枚の間にすき間 */
 #price-example .tc-use-card { background:#fff !important;border:1px solid #E4D6BF !important; }
 @media (min-width:641px) { #price-example .tc-steps { gap:12px !important; } }
+/* 12/23 階段の下：3回目の条件（LINE新規おともだち登録） */
+#price-example .tc-line-note { margin:14px 0 0;font-size:14px;line-height:1.65;color:#5A4A3F;text-align:center; }
+#price-example .tc-line-note b { color:#C8161D;font-weight:700; }
+#period .pi li small { display:block;font-size:13px;color:#6f6257; }
+#price-example .tc-steps + .tc-line-note { margin-top:18px !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5475,12 +5480,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
           <p class="tc-tag">Wチャンス</p>
         </li>
         <li class="tc-step tc-step-max">
-          <p class="tc-how"><span class="tc-plus">＋</span>さらに<br class="br-pc">LINE会員連携</p>
+          <p class="tc-how"><span class="tc-plus">＋</span>さらに<br class="br-pc">LINEおともだち登録</p>
           <p class="tc-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></p>
           <p class="tc-cnt"><b>3</b>回</p>
           <p class="tc-tag">トリプルチャンス</p>
         </li>
       </ol>
+      <p class="tc-line-note">※3回目は、アイメガネ公式LINEに<br class="br-sp"><b>新規でおともだち登録</b>された方が対象です<br>（すでに登録済みの方は対象外）</p>
 
       <p class="tc-div" aria-hidden="true"><img src="images/newyear_tsubaki-fv_160_130.svg" alt=""></p>
       <p class="tc-sub">当たったクーポンの使い方</p>
@@ -5498,7 +5504,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       </div>
 
       <a href="#shop-search" class="dc-band-btn tc-btn"><span class="ny-btn-main">WEB予約して2回チャンス</span></a>
-      <p class="tc-btn-sub">さらにLINE会員連携で3回！</p>
+      <p class="tc-btn-sub">さらにLINEおともだち登録で3回！</p>
       <p class="tc-note">※1回のお買い物で使えるクーポンは1枚です<br>※クーポン有効期限：2027年2月19日（金）まで<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
     </div>
 
@@ -5562,7 +5568,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
         <div class="period-info">
           <dl class="pi">
             <div class="pi-row"><dt>対象</dt><dd>メガネ・サングラス・<br class="br-sp">コンタクト・補聴器・アクセサリー<small>※一部ご利用いただけない商品があります</small></dd></div>
-            <div class="pi-row"><dt>スロット</dt><dd><ul><li>ご来店でお一人様1回</li><li>WEB予約してご来店で2回</li><li>さらにLINE会員連携で3回</li><li>クーポンがなくなり次第、終了</li></ul></dd></div>
+            <div class="pi-row"><dt>スロット</dt><dd><ul><li>ご来店でお一人様1回</li><li>WEB予約してご来店で2回</li><li>さらにLINE新規おともだち登録で3回<small>（すでに登録済みの方は対象外）</small></li><li>クーポンがなくなり次第、終了</li></ul></dd></div>
             <div class="pi-row"><dt>クーポン</dt><dd><ul><li>税込11,000円以上で一件につき1枚</li><li>当たった中から好きな1枚を選べます</li><li>残りはご家族・ご友人にゆずれます</li></ul></dd></div>
             <div class="pi-row"><dt>併用・注意</dt><dd><ul><li>他の特典・割引との併用は1種類まで</li><li>メガネ下取りキャンペーンとも併用可</li><li>発行店舗でのみ利用可・換金不可</li></ul></dd></div>
           </dl>
@@ -5601,7 +5607,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <p class="ny-fc-pre">事前のWEB予約で</p>
       <h2 class="ny-fc-w"><em>Wチャンス！</em></h2>
       <p class="ny-fc-sub">ハズレなしスロット<br class="br-sp">（最大5,500円OFF）を<br>2回まわせます</p>
-      <p class="ny-fc-line">さらにLINE会員連携で<strong>3回</strong>に</p>
+      <p class="ny-fc-line">さらにLINEおともだち登録で<strong>3回</strong>に</p>
       <a href="#shop-search" class="ny-fc-btn">お近くの店舗をWEB予約</a>
       <p class="ny-fc-note">※税込11,000円以上で一件につき1枚利用可<br>※有効期限：2027年2月19日（金）まで<br><a href="#period" class="ny-fc-more">くわしい条件はキャンペーン概要へ</a></p>
     </div>
@@ -5614,7 +5620,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <!-- フローティングCTA -->
 <div class="float-cta" id="floatCta">
   <div class="float-cta-inner">
-    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINE会員連携で<strong>トリプルチャンス！</strong></span><span class="fct-sp">スロットで<strong>最大5,500円OFF</strong></span></div>
+    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINEおともだち登録で<strong>トリプルチャンス！</strong></span><span class="fct-sp">スロットで<strong>最大5,500円OFF</strong></span></div>
     <div class="float-cta-left">
       <span class="float-cta-label">NEW YEARフェア 12/28〜1/24</span>
       <a href="#shop-search" class="float-cta-btn">今すぐ予約</a>
