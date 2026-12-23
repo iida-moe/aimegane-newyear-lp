@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 270" width="360" height="270">
+  <!-- 12/23 スロット（店頭のiPadの抽選アプリ）のイラスト・LPの赤／金／クリーム／こげ茶 -->
+  <defs>
+    <clipPath id="r1"><rect x="74" y="92" width="64" height="86" rx="6"/></clipPath>
+    <clipPath id="r2"><rect x="148" y="92" width="64" height="86" rx="6"/></clipPath>
+    <clipPath id="r3"><rect x="222" y="92" width="64" height="86" rx="6"/></clipPath>
+  </defs>
+
+  <!-- きらきら -->
+  <g fill="#C9A24B">
+    <path d="M30 60 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4z"/>
+    <path d="M322 40 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3z"/>
+    <path d="M330 196 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z"/>
+    <circle cx="44" cy="200" r="3"/>
+    <circle cx="304" cy="18" r="2.5"/>
+  </g>
+
+  <!-- タブレット本体 -->
+  <rect x="40" y="24" width="280" height="226" rx="22" fill="#3A1F0F"/>
+  <rect x="54" y="38" width="252" height="198" rx="10" fill="#FFF8EC"/>
+  <circle cx="180" cy="31" r="2.5" fill="#6A4A33"/>
+
+  <!-- 画面の上の帯 -->
+  <rect x="54" y="38" width="252" height="38" rx="10" fill="#E62418"/>
+  <rect x="54" y="62" width="252" height="14" fill="#E62418"/>
+  <g fill="#FFFFFF">
+    <circle cx="96" cy="57" r="3"/><circle cx="264" cy="57" r="3"/>
+  </g>
+  <text x="180" y="64" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-weight="900" font-size="19" letter-spacing="3" fill="#FFFFFF">SLOT</text>
+
+  <!-- リールの枠 -->
+  <rect x="66" y="86" width="228" height="98" rx="10" fill="#FFFFFF" stroke="#C9A24B" stroke-width="3"/>
+  <g fill="#FBF3E4" stroke="#E4CFA6" stroke-width="1.5">
+    <rect x="74" y="92" width="64" height="86" rx="6"/>
+    <rect x="148" y="92" width="64" height="86" rx="6"/>
+    <rect x="222" y="92" width="64" height="86" rx="6"/>
+  </g>
+
+  <!-- リール1：メガネ（上下に次の絵が少しのぞく） -->
+  <g clip-path="url(#r1)">
+    <g fill="none" stroke="#C8161D" stroke-width="4" stroke-linecap="round">
+      <circle cx="94" cy="135" r="11"/><circle cx="118" cy="135" r="11"/>
+      <path d="M105 133 q1 -3 2 0"/><path d="M83 131 l-5 -3"/><path d="M129 131 l5 -3"/>
+    </g>
+    <g fill="#E3C98C"><circle cx="106" cy="92" r="9"/><circle cx="106" cy="179" r="9"/></g>
+  </g>
+
+  <!-- リール2：羊（FVの羊をシンプルに） -->
+  <g clip-path="url(#r2)">
+    <g fill="#E62418">
+      <circle cx="166" cy="124" r="10"/><circle cx="180" cy="118" r="11"/><circle cx="194" cy="124" r="10"/>
+      <circle cx="163" cy="138" r="9"/><circle cx="197" cy="138" r="9"/>
+    </g>
+    <path d="M160 132 q-8 -2 -8 6 q0 6 7 4" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M200 132 q8 -2 8 6 q0 6 -7 4" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+    <ellipse cx="180" cy="142" rx="13" ry="15" fill="#FFFFFF"/>
+    <g fill="none" stroke="#C8161D" stroke-width="2.2">
+      <circle cx="174" cy="139" r="5"/><circle cx="186" cy="139" r="5"/><path d="M179 139 h2"/>
+    </g>
+    <g fill="#3A1F0F"><circle cx="174" cy="139" r="1.6"/><circle cx="186" cy="139" r="1.6"/></g>
+    <path d="M177 151 q3 2 6 0" fill="none" stroke="#3A1F0F" stroke-width="1.6" stroke-linecap="round"/>
+    <g fill="#E3C98C"><circle cx="180" cy="92" r="9"/><circle cx="180" cy="179" r="9"/></g>
+  </g>
+
+  <!-- リール3：メガネ -->
+  <g clip-path="url(#r3)">
+    <g fill="none" stroke="#C8161D" stroke-width="4" stroke-linecap="round">
+      <circle cx="242" cy="135" r="11"/><circle cx="266" cy="135" r="11"/>
+      <path d="M253 133 q1 -3 2 0"/><path d="M231 131 l-5 -3"/><path d="M277 131 l5 -3"/>
+    </g>
+    <g fill="#E3C98C"><circle cx="254" cy="92" r="9"/><circle cx="254" cy="179" r="9"/></g>
+  </g>
+
+  <!-- そろった線 -->
+  <path d="M68 135 h6 M286 135 h6" stroke="#E62418" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- スタートボタン -->
+  <rect x="122" y="196" width="116" height="30" rx="15" fill="#E62418"/>
+  <text x="180" y="216" text-anchor="middle" font-family="'Noto Sans JP', sans-serif" font-weight="900" font-size="14" letter-spacing="4" fill="#FFFFFF">START</text>
+</svg>

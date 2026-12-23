@@ -5235,6 +5235,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #price-example .tc-line-note b { color:#C8161D;font-weight:700; }
 #period .pi li small { display:block;font-size:13px;color:#6f6257; }
 #price-example .tc-steps + .tc-line-note { margin-top:18px !important; }
+/* 12/23 スロットのアイコン（チラシと同じ形）をリード文の左に／LINEの注記は左ぞろえ */
+#deals .ny-deals-lead { display:flex;justify-content:center;align-items:center;gap:14px; }
+#deals .ny-deals-lead > span { text-align:left; }
+#deals .ny-slot-ico { width:62px;height:auto;flex:none; }
+@media (max-width:640px) { #deals .ny-deals-lead { gap:10px; } #deals .ny-slot-ico { width:52px; } }
+#price-example .tc-line-note { display:table;margin-left:auto !important;margin-right:auto !important;text-align:left; }
+@media (max-width:640px) { #deals .ny-deals-lead { flex-direction:column;gap:8px; } #deals .ny-deals-lead > span { text-align:center; } #deals .ny-slot-ico { width:56px; } }  /* 12/23 スマホは文字が3行になるのでアイコンを上に */
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5382,7 +5389,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <section id="deals">
   <div class="sec">
     <h2 class="st rv">スロットクーポン<em>内容</em></h2>
-    <p class="ny-deals-lead rv">期間中にご来店の方<span class="ny-deals-em">全員</span>が、<br class="br-sp">店頭のスロットに挑戦できます。</p>
+    <p class="ny-deals-lead rv"><img class="ny-slot-ico" src="images/newyear_slot_240_220.svg" width="240" height="220" alt=""><span>期間中にご来店の方<span class="ny-deals-em">全員</span>が、<br class="br-sp">店頭のスロットに挑戦できます。</span></p>
     <div class="prize-list rv">
       <span class="ny-nolose" aria-hidden="true">ハズレ<br>なし！</span>
       <div class="prize-row prize-row-1st"><span class="prize-rank">1等</span><span class="prize-amount"><small>¥</small>5,500 <small>OFF</small></span></div>

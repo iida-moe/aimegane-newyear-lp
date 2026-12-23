@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" width="240" height="220">
+<!-- 12/23 チラシのスロット台に合わせた形・こげ茶の台＋白い窓に赤い777＋赤いレバー／12/23 赤い帯の上に置くので屋根は金・レバーの玉は黄に -->
+<path d="M44 52 q76 -40 152 0 v6 h-152z" fill="#C9A24B"/>
+<rect x="34" y="56" width="172" height="148" rx="12" fill="#3A1F0F"/>
+<rect x="50" y="76" width="140" height="70" rx="6" fill="#fff"/>
+<path d="M96.7 76 v70 M143.3 76 v70" stroke="#3A1F0F" stroke-width="3"/>
+<g fill="#E62418" font-family="'M PLUS 1', sans-serif" font-weight="900" font-size="48" text-anchor="middle"><text x="73.5" y="129">7</text><text x="120" y="129">7</text><text x="166.5" y="129">7</text></g>
+<g fill="#F9C400"><circle cx="66" cy="166" r="5"/><circle cx="93" cy="166" r="5"/><circle cx="120" cy="166" r="5"/><circle cx="147" cy="166" r="5"/><circle cx="174" cy="166" r="5"/></g>
+<rect x="64" y="182" width="112" height="8" rx="4" fill="#5A3A22"/>
+<path d="M206 118 h12 v-58" fill="none" stroke="#3A1F0F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="218" cy="50" r="11" fill="#F9C400"/>
+</svg>
