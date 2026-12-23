@@ -5358,6 +5358,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 /* 12/23 遠近ブロックの下の区切り線（金の二重線＋椿）をなくす：下の「さらに」の札で切りかわるので線は重ね飾り。余白は少しつめる */
 #price-example .neb .neb-mizuhiki { visibility:hidden !important;height:0 !important;margin:40px 0 0 !important; }
 @media (max-width:640px) { #price-example .neb .neb-mizuhiki { margin:28px 0 0 !important; } }
+/* 12/23 価格例カードを少し華やかに：見出しを赤帯＋金の二重線・椿／カードの内側に金の細線／価格の下地をうすいクリーム */
+#price-example .pex-inner > .pex-one { position:relative;border-color:#E2C98F !important; }
+#price-example .pex-inner > .pex-one::after { content:"";position:absolute;inset:5px;border:1px solid #E2C98F;border-radius:4px;pointer-events:none;z-index:2; }
+#price-example .pex-one-category { background:#C8161D !important;color:#fff !important;border-bottom:4px double #E9C46A !important;gap:12px !important; }
+#price-example .pex-one-category::before, #price-example .pex-one-category::after { display:inline-block !important;content:"" !important;width:1.3em !important;height:1.05em !important;background:url("images/newyear_tsubaki-fv-line_160_130.svg") center/contain no-repeat !important; }
+#price-example .pex-one-category::after { transform:scaleX(-1); }
+#price-example .pex-one-body { background:linear-gradient(#fff 0%,#FFF8EC 100%) !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
