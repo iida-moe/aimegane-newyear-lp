@@ -5355,6 +5355,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #price-example .ne-item span { font-size:13px !important; }
 }
 @media (max-width:360px) { #price-example .ne-formula { zoom:.9; } }
+/* 12/23 遠近ブロックの下の区切り線（金の二重線＋椿）をなくす：下の「さらに」の札で切りかわるので線は重ね飾り。余白は少しつめる */
+#price-example .neb .neb-mizuhiki { visibility:hidden !important;height:0 !important;margin:40px 0 0 !important; }
+@media (max-width:640px) { #price-example .neb .neb-mizuhiki { margin:28px 0 0 !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
