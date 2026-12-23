@@ -5263,6 +5263,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 /* 12/23 セット内容：枠をはずし、幅を上の価格カード2枚分（820px）にそろえる・上に細い金の線だけ（A案） */
 #price-example .neb { width:820px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;border:none !important;border-top:1px solid #E4CFA6 !important;border-radius:0 !important;background:none !important;box-shadow:none !important;padding-top:40px !important; }
 @media (max-width:640px) { #price-example .neb { padding-top:28px !important;padding-left:0 !important;padding-right:0 !important; } }
+/* 12/23 「ここがうれしい！」の右の空きにスロットのイラストを少し傾けて置く */
+#deals .ny-happy { position:relative;overflow:visible !important; }
+#deals .ny-happy-slot { position:absolute;top:50%;right:-190px;width:150px;height:auto;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 6px 10px rgba(60,10,0,.25));pointer-events:none; }
+@media (max-width:1100px) { #deals .ny-happy-slot { right:-150px;width:118px; } }
+@media (max-width:900px) { #deals .ny-happy-slot { top:-34px;right:-8px;width:78px;transform:rotate(10deg); } }
+@media (max-width:640px) { #deals .ny-happy-slot { top:-30px;right:-10px;width:62px; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5419,6 +5425,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <div class="prize-row prize-row-4th prize-row-last"><span class="prize-rank">4等</span><span class="prize-amount"><small>¥</small>550 <small>OFF</small></span></div>
     </div>
     <div class="ny-happy rv">
+      <img class="ny-happy-slot" src="images/newyear_slot_240_220.svg" width="240" height="220" alt="">
       <p class="ny-happy-ttl">ここがうれしい！</p>
       <ul>
         <li><b>お買い物なし</b>でもスロット挑戦OK</li>
