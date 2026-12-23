@@ -5209,6 +5209,10 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:640px) { #price-example .neb .ne-zero-yen { top:3px; } }
 /* 12/23 「遠近両用レンズとは」の説明文：青っぽいグレー#555→茶色系にそろえる */
 #price-example .neb .ne-about { color:#5A4A3F !important; }
+/* 12/23 「事前のWEB予約がおトク」はリボンをやめて、赤い文字＋左右に細い金の線（赤いリボンはトリプルチャンスだけ） */
+#price-example .tc-eyebrow { display:inline-flex !important;align-items:center;gap:16px;background:none !important;clip-path:none !important;color:#C8161D !important;padding:0 !important;font-size:16px !important;font-weight:700 !important;letter-spacing:.1em;border-radius:0 !important;margin-bottom:10px !important; }
+#price-example .tc-eyebrow::before, #price-example .tc-eyebrow::after { content:'' !important;display:block !important;position:static !important;width:44px;height:1px;background:#C9A24B !important;border:0 !important;clip-path:none !important;transform:none !important; }
+@media (max-width:640px) { #price-example .tc-eyebrow { font-size:14px !important;gap:12px; } #price-example .tc-eyebrow::before, #price-example .tc-eyebrow::after { width:32px; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
