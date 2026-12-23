@@ -5204,6 +5204,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:640px) { #price-example .neb .ne-zero-yen { margin-left:-4px !important; } }
 /* 12/23 「遠近両用レンズとは」と説明を左ぞろえ（かたまりはまん中に置く） */
 #price-example .neb .ne-about { display:table !important;margin-left:auto !important;margin-right:auto !important;text-align:left !important; }
+/* 12/23 「円」が少し浮いている→下げて「追加料金」の下はしにそろえる */
+#price-example .neb .ne-zero-yen { position:relative;top:5px; }
+@media (max-width:640px) { #price-example .neb .ne-zero-yen { top:3px; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
