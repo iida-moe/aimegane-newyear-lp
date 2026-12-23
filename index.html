@@ -5225,6 +5225,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #price-example .tc-ttl { margin-bottom:8px !important; }
 #price-example .tc-lead { margin:0 0 26px;font-size:16px;color:#5A4A3F;line-height:1.6; }
 @media (max-width:640px) { #price-example .tc-lead { font-size:15px;margin-bottom:18px; } }
+@media (max-width:640px) { #price-example .tc-lead { font-size:clamp(13px,3.85vw,15px) !important;white-space:nowrap; } }
+@media (max-width:340px) { #price-example .tc-lead { white-space:normal; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5454,8 +5456,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     <!-- 12/21 トリプルチャンス（作り直し）：回数の増え方 → 当たったクーポンの使い方 → ボタン -->
     <div class="tc rv" id="triple">
       <p class="tc-eyebrow">事前のWEB予約がおトク</p>
-      <h3 class="tc-ttl">スロット抽選<br class="br-sp"><span class="tc-ttl-em">最大3回</span>のチャンス！</h3>
-      <p class="tc-lead">当たったクーポンで、<br class="br-sp">お得にお買い物できます</p>
+      <h3 class="tc-ttl">スロット抽選<br class="br-sp"><span class="tc-ttl-em">最大3回</span>チャンス！</h3>
+      <p class="tc-lead">当たったクーポンの中から、<br class="br-sp">いちばんお得な1枚をお使いいただけます</p>
 
       <ol class="tc-steps">
         <li class="tc-step">
