@@ -5173,6 +5173,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 }
 /* 12/23 期間の「〜」が1に寄って見える→全角カッコの余白を詰めて、〜の左右に同じすき間 */
 @media (min-width:641px) { .float-cta .float-cta-right::before { content:'NEW YEARフェア　12/28（月） 〜 1/24（日）';font-feature-settings:"palt"; } }
+/* 12/23 PC：※がフレーム・標準レンズの文字とほぼ同じ大きさ→※は小さく薄く（説明文の位置づけ） */
+@media (min-width:641px) {
+  #price-example .ne-notes li { font-size:14px !important;line-height:1.7 !important;color:#7a6b5e !important; }
+  #price-example .ne-notes li + li { margin-top:2px; }
+}
+@media (min-width:641px) { #price-example .ne-item span { font-size:18px !important;font-weight:700 !important; } #price-example .ne-notes li { font-size:13.5px !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
