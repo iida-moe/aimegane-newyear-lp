@@ -5242,6 +5242,24 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:640px) { #deals .ny-deals-lead { gap:10px; } #deals .ny-slot-ico { width:52px; } }
 #price-example .tc-line-note { display:table;margin-left:auto !important;margin-right:auto !important;text-align:left; }
 @media (max-width:640px) { #deals .ny-deals-lead { flex-direction:column;gap:8px; } #deals .ny-deals-lead > span { text-align:center; } #deals .ny-slot-ico { width:56px; } }  /* 12/23 スマホは文字が3行になるのでアイコンを上に */
+/* 12/23 使い方：見出し横の線をやめる（上の椿の区切りだけ）・カード見出しを1行に・条件を1行で追加 */
+#price-example .tc-sub::before, #price-example .tc-sub::after { display:none !important; }
+#price-example .tc-use-card { padding:20px 22px 18px 64px !important; }
+#price-example .tc-use-num { top:19px !important; }
+#price-example .tc-use-ex { margin-top:6px !important; }
+#price-example .tc-use-rule { margin:16px 0 0;font-size:16px;line-height:1.6;color:#3A2A1F;text-align:center; }
+#price-example .tc-use-rule b { color:#C8161D;font-weight:700; }
+@media (max-width:640px) {
+  #price-example .tc-use-card { padding:14px 14px 13px 52px !important; }
+  #price-example .tc-use-num { top:14px !important; }
+  #price-example .tc-use-ex { font-size:14px !important; }
+  #price-example .tc-use-rule { font-size:14px;margin-top:12px; }
+}
+@media (max-width:360px) { #price-example .tc-use-card { padding:13px 10px 12px 44px !important; } #price-example .tc-use-num { left:10px !important; } #price-example .tc-use-ttl { font-size:14px !important;letter-spacing:0 !important; } #price-example .tc-use-ex { font-size:13px !important; } }  /* 12/23 320pxで見出しが折れる */
+@media (max-width:340px) { #price-example .tc-use-ttl { font-size:13px !important; } }
+@media (max-width:360px) { #price-example .tc-use-rule { font-size:13px; } #price-example .tc-note { font-size:12px !important;letter-spacing:0 !important; } }  /* 12/23 320pxで折れる */
+@media (max-width:360px) { html body #price-example p.tc-note { font-size:12px !important;letter-spacing:0 !important; } }
+@media (max-width:360px) { html body #price-example p.tc-note { font-size:13px !important; } }  /* 12/23 改行で収めたので小さくしすぎない */
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5500,19 +5518,20 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <div class="tc-use">
         <div class="tc-use-card">
           <p class="tc-use-num">1</p>
-          <p class="tc-use-ttl">好きな1枚を選んで<br>お買い物に使う</p>
-          <p class="tc-use-ex">例：1,100円・1,100円・<br class="br-sp">5,500円の<br class="br-pc">3枚なら<br class="br-sp"><b>5,500円OFF</b>を使う</p>
+          <p class="tc-use-ttl">いちばんお得な1枚を使う</p>
+          <p class="tc-use-ex">例：1,100円・1,100円・<br>5,500円が出たら<br><b>5,500円OFF</b>を使用</p>
         </div>
         <div class="tc-use-card">
           <p class="tc-use-num">2</p>
-          <p class="tc-use-ttl">残りのクーポンは<br>家族や友人にゆずれる</p>
-          <p class="tc-use-ex">例：5,500円OFFが2枚なら<br>1枚を家族に<br class="br-sp">（家族も<b>5,500円OFF</b>）</p>
+          <p class="tc-use-ttl">残りはご家族などにゆずれる</p>
+          <p class="tc-use-ex">ゆずられた方も<br>スロットに挑戦して、<br><b>お得なほう</b>を使えます</p>
         </div>
       </div>
+      <p class="tc-use-rule">使えるのは<b>1回のお会計で1枚</b><br class="br-sp">（税込11,000円以上のお買い物）</p>
 
       <a href="#shop-search" class="dc-band-btn tc-btn"><span class="ny-btn-main">WEB予約して2回チャンス</span></a>
       <p class="tc-btn-sub">さらにLINEおともだち登録で3回！</p>
-      <p class="tc-note">※1回のお買い物で使えるクーポンは1枚です<br>※クーポン有効期限：2027年2月19日（金）まで<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
+      <p class="tc-note">※クーポン有効期限：<br class="br-sp">2027年2月19日（金）まで<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
     </div>
 
   </div>
