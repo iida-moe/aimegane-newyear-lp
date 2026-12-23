@@ -5390,7 +5390,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     try { if (sessionStorage.getItem(STORAGE_KEY) === 'true') unlock(); } catch (e) {}
     form.addEventListener('submit', function (e) {
       e.preventDefault();
-      if (input.value === PASSWORD) { try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) {} unlock(); }
+      var v = (input.value || '').normalize('NFKC').replace(/\s+/g, '').toLowerCase(); /* 12/23 大文字・全角・スペースでも開く */
+      if (v === PASSWORD) { try { sessionStorage.setItem(STORAGE_KEY, 'true'); } catch (e) {} unlock(); }
       else { error.style.display = 'block'; input.value = ''; input.focus(); }
     });
   })();
