@@ -5290,6 +5290,27 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   -webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 27px) no-repeat, radial-gradient(circle at 50% 0,#000 21px,transparent 21.6px) 0 100%/40px 28px repeat-x;
   mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 27px) no-repeat, radial-gradient(circle at 50% 0,#000 21px,transparent 21.6px) 0 100%/40px 28px repeat-x; }
 #deals + #price-example, #price-example { margin-top:-28px;padding-top:28px; }
+/* 12/23 最終CTA：白いカードをやめ、赤い七宝の上に直接のせる・文言を「最大3回」にそろえる */
+#fcta .ny-fc-card { background:none !important;box-shadow:none !important;border:none !important;border-radius:0 !important;padding:0 !important;max-width:720px !important;margin:clamp(72px,8vw,96px) auto 0 !important; }
+#fcta .ny-fc-card::before, #fcta .ny-fc-card::after, #fcta .ny-fc-wool, #fcta .ny-fc-base { display:none !important; }
+#fcta .ny-fc-date { background:none !important;border:1px solid rgba(255,255,255,.7) !important;color:#fff !important;border-radius:2px !important;padding:5px 16px !important;font-size:15px !important;letter-spacing:.08em; }
+#fcta .ny-fc-pre { color:#fff !important;margin-top:20px !important;font-size:19px !important;line-height:1.6; }
+#fcta .ny-fc-w { color:#fff !important;font-family:'Noto Sans JP',sans-serif !important;font-weight:900 !important;font-size:clamp(30px,3.6vw,42px) !important;line-height:1.35 !important;letter-spacing:.04em;margin-top:6px !important; }
+#fcta .ny-fc-w em { font-style:normal;color:#F9C400 !important;font-family:'M PLUS 1','Noto Sans JP',sans-serif;font-size:1.22em; }
+#fcta .ny-fc-sub { color:#fff !important;margin-top:14px !important;font-size:17px !important;line-height:1.7 !important; }
+#fcta .ny-fc-btn { display:block;max-width:400px !important;margin:28px auto 0 !important;background:#F9C400 !important;color:#3A1F0F !important;border-radius:6px !important;box-shadow:0 4px 0 rgba(120,20,0,.35) !important;font-weight:900 !important;font-size:19px !important;padding:18px 20px !important; }
+#fcta .ny-fc-btn::after { border-color:#3A1F0F !important; }
+#fcta .ny-fc-note { color:rgba(255,255,255,.88) !important;margin-top:20px !important;font-size:13px !important;line-height:1.8 !important; }
+#fcta .ny-fc-more { color:#fff !important; }
+@media (max-width:640px) {
+  #fcta .ny-fc-card { margin-top:56px !important; }
+  #fcta .ny-fc-pre { font-size:16px !important;margin-top:16px !important; }
+  #fcta .ny-fc-w { font-size:clamp(24px,7.4vw,30px) !important; }
+  #fcta .ny-fc-sub { font-size:15px !important; }
+  #fcta .ny-fc-btn { font-size:17px !important;padding:16px !important; }
+  #fcta .ny-fc-note { font-size:12px !important; }
+}
+#fcta .ny-fc-btn { position:relative; } #fcta .ny-fc-btn::after { content:"" !important;position:absolute;right:24px;top:50%;width:9px !important;height:9px !important;border:solid #3A1F0F !important;border-width:2.5px 2.5px 0 0 !important;background:none !important;transform:translateY(-50%) rotate(45deg) !important;margin:0 !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5661,12 +5682,11 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   <div class="ny-fc-card rv">
     <div class="ny-fc-body">
       <p class="ny-fc-date">12/28（月）〜1/24（日）</p>
-      <p class="ny-fc-pre">事前のWEB予約で</p>
-      <h2 class="ny-fc-w"><em>Wチャンス！</em></h2>
-      <p class="ny-fc-sub">ハズレなしスロット<br class="br-sp">（最大5,500円OFF）を<br>2回まわせます</p>
-      <p class="ny-fc-line">さらにLINEおともだち登録で<strong>3回</strong>に</p>
+      <p class="ny-fc-pre">事前のWEB予約＋<br class="br-sp">LINEおともだち登録で</p>
+      <h2 class="ny-fc-w">スロット抽選<br class="br-sp"><em>最大3回</em>チャンス！</h2>
+      <p class="ny-fc-sub">ハズレなし・最大5,500円OFFの<br class="br-sp">クーポンが当たります</p>
       <a href="#shop-search" class="ny-fc-btn">お近くの店舗をWEB予約</a>
-      <p class="ny-fc-note">※税込11,000円以上で一件につき1枚利用可<br>※有効期限：2027年2月19日（金）まで<br><a href="#period" class="ny-fc-more">くわしい条件はキャンペーン概要へ</a></p>
+      <p class="ny-fc-note">※使えるのは1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）<br>※クーポン有効期限：2027年2月19日（金）まで<br><a href="#period" class="ny-fc-more">くわしい条件はキャンペーン概要へ</a></p>
     </div>
   </div>
 </section>
