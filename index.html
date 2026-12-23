@@ -5217,6 +5217,10 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
    → 帯は z-index:-2、白いカード面と金の内線は ::after（z-index:-1）で帯の上に描く */
 #price-example #triple::before { z-index:-2 !important; }
 #price-example #triple::after { content:'';position:absolute;inset:0;z-index:-1;background:#fff;border-radius:4px;box-shadow:inset 0 0 0 11px #fff, inset 0 0 0 12px #C9A24B;pointer-events:none; }
+/* 12/23 トリプル：1回・2回のカードは白＋細い線（3回の赤いふちを際立たせる）／使い方の例を読みやすく15px */
+#price-example .tc-step:not(.tc-step-max) { background:#fff !important;border:1px solid #E4D6BF !important; }
+#price-example .tc-use-ex { font-size:15px !important;line-height:1.65 !important;color:#5A4A3F !important; }
+#price-example .tc-note { font-size:13px !important;line-height:1.7 !important; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5482,11 +5486,10 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
           <p class="tc-use-ex">例：5,500円OFFが2枚なら<br>1枚を家族に<br class="br-sp">（家族も<b>5,500円OFF</b>）</p>
         </div>
       </div>
-      <p class="tc-limit">クーポンの有効期限は<br class="br-sp"> <b>2027年2月19日（金）</b> まで</p>
 
       <a href="#shop-search" class="dc-band-btn tc-btn"><span class="ny-btn-main">WEB予約して2回チャンス</span></a>
       <p class="tc-btn-sub">さらにLINE会員連携で3回！</p>
-      <p class="tc-note">※1回のお買い物で使えるクーポンは1枚です<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
+      <p class="tc-note">※1回のお買い物で使えるクーポンは1枚です<br>※クーポン有効期限：2027年2月19日（金）まで<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
     </div>
 
   </div>
