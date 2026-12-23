@@ -5171,6 +5171,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   .float-cta .fct-pc strong { font-size:19px !important; }
   .float-cta .float-cta-btn { font-size:17px !important;padding:15px 30px !important;min-height:54px;white-space:nowrap; }
 }
+/* 12/23 期間の「〜」が1に寄って見える→全角カッコの余白を詰めて、〜の左右に同じすき間 */
+@media (min-width:641px) { .float-cta .float-cta-right::before { content:'NEW YEARフェア　12/28（月） 〜 1/24（日）';font-feature-settings:"palt"; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5555,7 +5557,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <!-- フローティングCTA -->
 <div class="float-cta" id="floatCta">
   <div class="float-cta-inner">
-    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINE会員連携で<strong>トリプルチャンス</strong></span><span class="fct-sp">スロットで<strong>最大5,500円OFF</strong></span></div>
+    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINE会員連携で<strong>トリプルチャンス！</strong></span><span class="fct-sp">スロットで<strong>最大5,500円OFF</strong></span></div>
     <div class="float-cta-left">
       <span class="float-cta-label">NEW YEARフェア 12/28〜1/24</span>
       <a href="#shop-search" class="float-cta-btn">今すぐ予約</a>
