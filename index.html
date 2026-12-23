@@ -5179,6 +5179,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #price-example .ne-notes li + li { margin-top:2px; }
 }
 @media (min-width:641px) { #price-example .ne-item span { font-size:18px !important;font-weight:700 !important; } #price-example .ne-notes li { font-size:13.5px !important; } }
+/* 12/23 PC：「にしても」→「追加料金0円」の間が広く、0円→「遠近両用レンズとは」がせまい→逆にする・0の左右を詰める */
+@media (min-width:641px) {
+  #price-example .neb .ne-head { margin-bottom:0 !important; }
+  #price-example .neb .ne-zero { display:flex !important;justify-content:center;align-items:baseline;gap:6px;margin:4px 0 26px !important;line-height:1 !important; }
+  #price-example .neb .ne-zero-num { line-height:1 !important;margin:0 !important; }
+}
+@media (min-width:641px) { #price-example .neb .ne-zero { margin-top:-12px !important; } #price-example .neb .ne-zero-num { line-height:.86 !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
