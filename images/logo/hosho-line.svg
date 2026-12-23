@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 72" width="60" height="72">
+<!-- 12/23 保証のアイコン（フレーム・レンズの線画にそろえた線の盾＋チェック） -->
+<g fill="none" stroke="#000" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">
+<path d="M30 4 L54 13 V34 C54 50 43 61 30 68 C17 61 6 50 6 34 V13 Z"/>
+<path d="M30 11 L48 18 V34 C48 46 40 55 30 61"/>
+<path d="M19 36 L27 44 L42 27"/>
+</g>
+</svg>

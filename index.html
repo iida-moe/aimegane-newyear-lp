@@ -5337,6 +5337,24 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 }
 @media (max-width:360px) { #period .pi dd, #period .pi dd li { letter-spacing:0 !important; } }
 @media (max-width:360px) { html body #period .pi dd ul li { font-size:13.5px !important;letter-spacing:-.01em !important; } }
+/* 12/23 セット内容：上の線は不要／保証を足して「フレーム＋標準レンズ＋保証＝セット価格」 */
+#price-example .neb { border-top:none !important;padding-top:8px !important; }
+.ne-icon-hosho { width:52px !important; }
+@media (max-width:640px) {
+  .ne-icon-hosho { width:38px !important; }
+  #price-example .ne-formula { gap:6px !important; }
+  #price-example .ne-item span { font-size:14px !important;white-space:nowrap; }
+}
+@media (max-width:640px) {
+  #price-example .ne-formula { gap:4px !important;justify-content:center !important; }
+  #price-example .ne-icon { height:40px !important; }
+  #price-example .ne-icon-megane { width:62px !important; } #price-example .ne-icon-lens { width:30px !important; } #price-example .ne-icon-hosho { width:32px !important; }
+  #price-example .ne-plus { width:14px !important;height:14px !important;margin:12px 2px 0 !important; }
+  #price-example .ne-eq { font-size:24px !important;margin:0 2px !important; }
+  #price-example .neb-set { width:60px !important;height:60px !important;font-size:13px !important;flex:none; }
+  #price-example .ne-item span { font-size:13px !important; }
+}
+@media (max-width:360px) { #price-example .ne-formula { zoom:.9; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5445,7 +5463,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     <span class="h-offer-line"><span class="h-offer-label">最大</span><span class="h-offer-num">5,500</span><span class="h-offer-unit">円OFF</span></span>
     <div class="hero-sp-cta-wrap">
       <a href="#shop-search" class="btn-h">お近くの店舗を予約</a>
-      <p class="h-note" style="padding-left:0;">※使えるのは1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）<br>※クーポン有効期限：2027年2月19日（金）まで<br>※他の特典・割引との併用は1種類まで<br>※クーポンがなくなり次第、スロット抽選を終了</p>
+      <p class="h-note" style="padding-left:0;">※使えるのは1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）<br>※クーポン有効期限：2027年2月19日（金）まで<br>※併用できるのはメガネ下取り（供養）・<br class="br-sp">LINEおともだち割引・眼科処方割引のみ<br>※クーポンがなくなり次第、スロット抽選を終了</p>
     </div>
   </div>
   <div class="hw">
@@ -5465,7 +5483,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     <div class="h-offer">
       <span class="h-offer-bottom-label"><strong style="color:#E3231B;font-size:1.1em;">ご来店の方全員に</strong>クーポンプレゼント</span>
       <span class="h-offer-line"><span class="h-offer-label">最大</span><span class="h-offer-num">5,500</span><span class="h-offer-unit">円OFF</span></span>
-      <p class="h-note">※使えるのは1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）<br>※クーポン有効期限：2027年2月19日（金）まで<br>※他の特典・割引との併用は1種類まで<br>※クーポンがなくなり次第、スロット抽選を終了</p>
+      <p class="h-note">※使えるのは1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）<br>※クーポン有効期限：2027年2月19日（金）まで<br>※併用できるのはメガネ下取り（供養）・<br class="br-sp">LINEおともだち割引・眼科処方割引のみ<br>※クーポンがなくなり次第、スロット抽選を終了</p>
     </div>
 
     <!-- ⑤ CTA -->
@@ -5550,6 +5568,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
         <div class="ne-item"><img src="images/logo/megane-crop.png" alt="" class="ne-icon ne-icon-megane"><span>フレーム</span></div>
         <span class="ne-plus" aria-hidden="true"></span>
         <div class="ne-item"><img src="images/logo/rennzu-crop.png" alt="" class="ne-icon ne-icon-lens"><span>標準レンズ</span></div>
+        <span class="ne-plus" aria-hidden="true"></span>
+        <div class="ne-item"><img src="images/logo/hosho-line.svg" alt="" class="ne-icon ne-icon-hosho"><span>保証</span></div>
         <span class="ne-eq" aria-hidden="true">＝</span>
         <span class="neb-set">セット<br>価格</span>
       </div>
@@ -5674,7 +5694,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
             <div class="pi-row"><dt>対象</dt><dd>メガネ・サングラス・<br class="br-sp">コンタクト・補聴器・アクセサリー<small>※一部ご利用いただけない商品があります</small></dd></div>
             <div class="pi-row"><dt>スロット</dt><dd><ul><li>ご来店でお一人様1回</li><li>WEB予約してご来店で2回</li><li>さらにLINE新規おともだち登録で3回<small>（すでに登録済みの方は対象外）</small></li><li>クーポンがなくなり次第、終了</li></ul></dd></div>
             <div class="pi-row"><dt>クーポン</dt><dd><ul><li>1回のお会計で1枚<br class="br-sp">（税込11,000円以上のお買い物）</li><li>当たった中から好きな1枚を選べます</li><li>残りはご家族・ご友人にゆずれます</li></ul></dd></div>
-            <div class="pi-row"><dt>併用・注意</dt><dd><ul><li>他の特典・割引との併用は1種類まで</li><li>メガネ下取りキャンペーンとも併用可</li><li>発行店舗でのみ利用可・換金不可</li></ul></dd></div>
+            <div class="pi-row"><dt>併用・注意</dt><dd><ul><li>併用できるのは下記のみ<small>－メガネ下取り（供養）<br>－LINEおともだち割引<br>－眼科処方割引</small></li><li>発行店舗でのみ利用可・換金不可</li></ul></dd></div>
           </dl>
         </div>
     </div>
