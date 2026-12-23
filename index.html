@@ -5284,6 +5284,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #deals .ny-happy { padding-right:160px !important;padding-left:28px !important; }
   #deals .ny-happy-slot { top:56%;right:34px;width:104px;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 4px 6px rgba(60,10,0,.18)); }
 }
+/* 12/23 赤い帯の下の波：別の赤い丸を足すのをやめ、#deals自体を波の形に切りぬく→七宝の柄が波の中まで続く */
+#price-example::before { display:none !important; }
+#deals { z-index:1;padding-bottom:calc(44px + 28px) !important;
+  -webkit-mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 27px) no-repeat, radial-gradient(circle at 50% 0,#000 21px,transparent 21.6px) 0 100%/40px 28px repeat-x;
+  mask:linear-gradient(#000,#000) 0 0/100% calc(100% - 27px) no-repeat, radial-gradient(circle at 50% 0,#000 21px,transparent 21.6px) 0 100%/40px 28px repeat-x; }
+#deals + #price-example, #price-example { margin-top:-28px;padding-top:28px; }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
