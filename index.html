@@ -5380,6 +5380,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #price-example .tc-use-card:first-child { display:flex;flex-direction:column; }
 #price-example .tc-use-card:first-child .ny-chips { justify-content:center;margin:auto 0 !important;padding-top:30px; }
 #price-example .tc-use-rule { border-top:1px solid #E2C98F !important;border-bottom:1px solid #E2C98F !important; }
+/* トリプル枠の下のベージュが152pxあって間のびしていた → 上と同じくらい（PC64・スマホ40）に */
+#price-example #triple { margin-bottom:0 !important; }
+#price-example .pex-inner { padding-bottom:64px !important; }
+@media (max-width:640px) { #price-example .pex-inner { padding-bottom:40px !important; } }
+/* ボタン下の一文：両はしの棒をなくし「トリプルチャンス！」に */
+#price-example .tc-btn-sub::before, #price-example .tc-btn-sub::after { content:none !important;display:none !important; }
+#price-example .tc-btn-sub { display:block !important;text-align:center;line-height:1.6; }
 @media (max-width:640px) { #price-example .ny-chip { padding:9px 2px 8px !important; } }
 @media (max-width:360px) { #price-example .ny-chip { padding:8px 0 7px !important; } }
 #price-example .ny-chip.on { border:2px solid #C8161D;background:#FFF1EF;color:#C8161D;font-size:23px;flex:1.3;max-width:150px; }
@@ -5675,7 +5682,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <p class="tc-use-rule">使えるのは<b>1回のお会計で1枚</b><br class="br-sp">（税込11,000円以上のご購入）</p>
 
       <a href="#shop-search" class="dc-band-btn tc-btn"><span class="ny-btn-main">WEB予約して2回チャンス</span></a>
-      <p class="tc-btn-sub">さらにLINEおともだち登録で3回！</p>
+      <p class="tc-btn-sub">さらにLINEおともだち登録で<br class="br-sp">トリプルチャンス！</p>
       <p class="tc-note">※クーポン有効期限：<br class="br-sp">2027年2月19日（金）まで<br>※クーポンがなくなり次第、<br class="br-sp">スロット抽選を終了</p>
     </div>
 
