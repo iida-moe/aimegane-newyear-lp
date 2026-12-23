@@ -5152,6 +5152,25 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #period .pi dt { font-size:14px; }
   #period .pi dd { font-size:15px;line-height:1.65; }
 }
+/* ══ 12/23 PCの追従CTA：小さく目立たない→高さを出して、文字とボタンをまん中にまとめる・期間も小さく添える ══ */
+@media (min-width:641px) {
+  .float-cta { padding:14px 32px !important;border-top:2px solid #C9A24B !important;box-shadow:0 -6px 20px rgba(58,31,15,.10) !important; }
+  .float-cta .float-cta-inner { max-width:1000px;margin:0 auto !important;justify-content:center !important;align-items:center;gap:44px; }
+  .float-cta .float-cta-right { flex-direction:column;align-items:flex-start !important;line-height:1.35 !important; }
+  .float-cta .float-cta-right::before { content:'NEW YEARフェア　12/28（月）〜1/24（日）';font-size:13px;font-weight:700;color:#8A6A3A;letter-spacing:.08em;margin-bottom:3px; }
+  .float-cta .fct-pc { font-size:19px !important;font-weight:700 !important;color:var(--ink) !important; }
+  .float-cta .fct-pc strong { font-size:25px !important;font-weight:900 !important;margin-left:.15em; }
+  .float-cta .float-cta-left { flex:0 0 auto; }
+  .float-cta .float-cta-btn { font-size:20px !important;padding:18px 52px !important;min-height:62px;letter-spacing:.06em; }
+}
+@media (min-width:641px) and (max-width:1000px) {
+  .float-cta { padding:12px 20px !important; }
+  .float-cta .float-cta-inner { gap:22px; }
+  .float-cta .float-cta-right::before { font-size:12px; }
+  .float-cta .fct-pc { font-size:15px !important; }
+  .float-cta .fct-pc strong { font-size:19px !important; }
+  .float-cta .float-cta-btn { font-size:17px !important;padding:15px 30px !important;min-height:54px;white-space:nowrap; }
+}
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
