@@ -5227,6 +5227,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 @media (max-width:640px) { #price-example .tc-lead { font-size:15px;margin-bottom:18px; } }
 @media (max-width:640px) { #price-example .tc-lead { font-size:clamp(13px,3.85vw,15px) !important;white-space:nowrap; } }
 @media (max-width:340px) { #price-example .tc-lead { white-space:normal; } }
+/* 12/23 トリプル：使い方カードも白＋細い線にそろえる／PCの階段3枚の間にすき間 */
+#price-example .tc-use-card { background:#fff !important;border:1px solid #E4D6BF !important; }
+@media (min-width:641px) { #price-example .tc-steps { gap:12px !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
