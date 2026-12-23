@@ -5186,6 +5186,19 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #price-example .neb .ne-zero-num { line-height:1 !important;margin:0 !important; }
 }
 @media (min-width:641px) { #price-example .neb .ne-zero { margin-top:-12px !important; } #price-example .neb .ne-zero-num { line-height:.86 !important; } }
+/* 12/23 まだ空いている→もっと詰める・「円」は「にしても」と同じ大きさに */
+#price-example .neb .ne-zero-yen { font-size:20px !important;font-weight:900;color:var(--ink); }
+@media (min-width:641px) {
+  #price-example .neb .ne-zero { margin-top:-26px !important;gap:4px !important; }
+  #price-example .neb .ne-zero-num { line-height:.8 !important; }
+}
+@media (max-width:640px) {
+  #price-example .neb .ne-zero-yen { font-size:16px !important; }
+  #price-example .neb .ne-zero { margin-top:-12px !important;gap:3px !important; }
+  #price-example .neb .ne-zero-num { line-height:.82 !important; }
+}
+@media (min-width:641px) { #price-example .neb .ne-zero { margin-top:-18px !important; } }
+@media (max-width:640px) { #price-example .neb .ne-zero { margin-top:-6px !important;margin-bottom:18px !important; } }
 </style>
 <style>
   .preview-gate { position: fixed; inset: 0; z-index: 9999; background: #D7261E; display: flex; align-items: center; justify-content: center; padding: 20px; }
@@ -5408,7 +5421,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <div class="neb-mizuhiki" aria-hidden="true"><span></span><span class="ne-fl"></span><span></span></div>
       <p class="neb-sarani">さらに</p>
       <p class="ne-head"><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
-      <p class="ne-zero">追加料金<span class="ne-zero-num">0</span>円</p>
+      <p class="ne-zero">追加料金<span class="ne-zero-num">0</span><span class="ne-zero-yen">円</span></p>
       <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>境目がなく遠くから手元まで<br class="br-sp">ほとんどの距離をカバーできる<br class="br-sp">便利なレンズです</p>
     </div>
 
