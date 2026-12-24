@@ -5124,8 +5124,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   .float-cta .fct-sp strong { font-size:clamp(17px,5.3vw,22px) !important; }
   .float-cta .float-cta-btn { padding:15px 16px !important; }
   #deals .ny-deals-lead { line-height:1.8 !important; }  /* 12/24 スマホは2行がくっついて見える→1.8（A案） */
-  .float-cta .float-cta-left { right:16px !important; }  /* 12/24 ボタンが右はしにくっついていた→左（18px）とそろえる */
-  .float-cta .float-cta-right { padding-right:126px !important; }
+  /* 12/24 文字とボタンをひとかたまりにして画面の中央に */
+  .float-cta .float-cta-inner { justify-content:center !important;gap:14px !important;padding:10px 16px !important; }
+  .float-cta .float-cta-right { padding-right:0 !important;flex:0 1 auto !important;width:auto !important;text-align:left; }
+  .float-cta .float-cta-left { position:static !important;transform:none !important;flex:0 0 auto !important; }
+  .float-cta .fct-sp { font-size:13px !important;letter-spacing:.02em; }
+  .float-cta .fct-sp strong { font-size:clamp(16px,4.9vw,20px) !important;margin-top:2px; }
 }
 /* ══ 12/22 背景：白と落ち着いたベージュをはっきり交互に（価格例=白／トリプル=ベージュの帯／参加方法=白／概要=ベージュ／店舗=白） ══ */
 #price-example { background:#fff !important; }
@@ -5440,7 +5444,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:40</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:45</p>
     </form>
   </div>
   <script>
@@ -5812,7 +5816,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <!-- フローティングCTA -->
 <div class="float-cta" id="floatCta">
   <div class="float-cta-inner">
-    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINEおともだち登録で<strong>トリプルチャンス！</strong></span><span class="fct-sp">スロットで<strong>最大5,500円OFF</strong></span></div>
+    <div class="float-cta-right"><span class="fct-pc">WEB予約＋LINEおともだち登録で<strong>トリプルチャンス！</strong></span><span class="fct-sp">WEB予約＋LINE登録で<strong>トリプルチャンス！</strong></span></div>
     <div class="float-cta-left">
       <span class="float-cta-label">NEW YEARフェア 12/28〜1/24</span>
       <a href="#shop-search" class="float-cta-btn">今すぐ予約</a>
