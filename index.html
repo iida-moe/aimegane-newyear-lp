@@ -5366,6 +5366,23 @@ html body #price-example .neb .ne-head .neb-sarani { position:static !important;
   html body #price-example .neb .ne-head { margin-top:28px !important; }
   html body #price-example .neb .ne-head .neb-sarani { font-size:19px !important;margin-bottom:6px !important; }
 }
+/* 12/24 PC：式の図を大きく／※の始まりをメガネのアイコンの左はしにそろえる（図と※を1つの箱に入れて、箱ごと中央に） */
+html body #price-example .neb .ne-set-box { display:table !important;margin:0 auto !important;text-align:left !important; }
+html body #price-example .neb .ne-set-box .ne-notes { display:block !important;width:auto !important;max-width:none !important;margin-left:0 !important;margin-right:0 !important;text-align:left !important; }
+@media (min-width:641px) {
+  html body #price-example .neb .ne-formula { zoom:1.25; }
+  html body #price-example .neb .ne-set-box .ne-notes { font-size:15px !important;margin-top:24px !important; }
+  html body #price-example .neb .ne-set-box .ne-notes li { font-size:15px !important; }
+}
+@media (min-width:641px) and (max-width:900px) { html body #price-example .neb .ne-formula { zoom:1.1; } }
+/* 12/24 「追加料金0円」を大きくして、「追」の始まりを「遠」に・「円」の終わりを「も」にそろえる（2行を1つの箱に入れて、箱の幅＝上の行の幅） */
+html body #price-example .neb .ne-hz { display:table !important;margin:0 auto !important; }
+html body #price-example .neb .ne-hz .ne-head { display:block !important;margin-left:0 !important;margin-right:0 !important;text-align:center !important; }
+html body #price-example .neb .ne-hz .ne-zero { justify-content:flex-start !important;font-size:47px !important; }
+html body #price-example .neb .ne-hz .ne-zero-num { margin-left:auto !important; }
+@media (min-width:641px) and (max-width:900px) { html body #price-example .neb .ne-hz .ne-zero { font-size:36px !important; } }
+@media (max-width:640px) { html body #price-example .neb .ne-hz .ne-zero { font-size:35px !important; } }
+html body #price-example .neb .ne-set-box .neb-set { text-align:center !important; }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5526,7 +5543,7 @@ html body #price-example .neb .ne-head .neb-sarani { position:static !important;
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 13:50</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 14:37</p>
     </form>
   </div>
   <script>
@@ -5716,6 +5733,7 @@ html body #price-example .neb .ne-head .neb-sarani { position:static !important;
     <!-- 遠近両用レンズ訴求（B案） -->
     <div class="neb rv">
       <p class="ne-label">セット価格に含まれるもの</p>
+      <div class="ne-set-box">
       <div class="ne-formula">
         <div class="ne-item"><img loading="lazy" src="images/logo/megane-crop.png" alt="" class="ne-icon ne-icon-megane"><span>フレーム</span></div>
         <span class="ne-plus" aria-hidden="true"></span>
@@ -5729,9 +5747,12 @@ html body #price-example .neb .ne-head .neb-sarani { position:static !important;
         <li>標準レンズは遠用・近用・遠近・中近・<br class="br-sp">近々・アシストすべて対象</li>
         <li>超薄型・コーティング・レンズの<br class="br-sp">グレード変更等は別途料金</li>
       </ul>
+      </div>
       <div class="neb-mizuhiki" aria-hidden="true"><span></span><span class="ne-fl"></span><span></span></div>
+      <div class="ne-hz">
       <p class="ne-head"><span class="neb-sarani">さらに！</span><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
       <p class="ne-zero">追加料金<span class="ne-zero-num">0</span><span class="ne-zero-yen">円</span></p>
+      </div>
       <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>遠くから手元まで1本で見えるレンズです</p>
     </div>
 
