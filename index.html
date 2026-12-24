@@ -5339,6 +5339,17 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 html body #price-example .neb .ne-about { width:auto !important;max-width:100% !important;text-align:center !important;margin-top:14px !important; }
 html body #price-example .neb .ne-about .ne-about-ttl { display:inline-block !important;text-align:center !important; }
 @media (max-width:360px) { html body #price-example .neb .ne-about { font-size:14px !important;letter-spacing:0 !important; } }
+/* 12/24 セット内容の図：＝が上に・丸が下にずれていた／アイコンと＋の間が6pxと23pxでちがった
+   →文字（フレーム等）をアイコンの下に浮かせて、アイコン同士の間を同じに・＋＝丸をアイコンの真ん中の高さに */
+html body #price-example .neb .ne-formula { display:flex !important;align-items:center !important;justify-content:center !important;gap:16px !important;padding-bottom:32px !important;flex-wrap:nowrap !important; }
+html body #price-example .neb .ne-item { position:relative !important;flex:none !important;width:auto !important;min-width:0 !important;margin:0 !important;padding:0 !important;display:block !important; }
+html body #price-example .neb .ne-item img { display:block !important;margin:0 !important; }
+html body #price-example .neb .ne-item span { position:absolute !important;left:50% !important;top:calc(100% + 10px) !important;transform:translateX(-50%) !important;white-space:nowrap !important;margin:0 !important; }
+html body #price-example .neb .ne-plus { margin:0 !important;align-self:center !important; }
+html body #price-example .neb .ne-eq { margin:0 -4px !important;align-self:center !important; }
+html body #price-example .neb .neb-set { margin:0 0 0 2px !important;align-self:center !important; }
+@media (max-width:640px) { html body #price-example .neb .ne-formula { gap:12px !important;padding-bottom:28px !important; } }
+@media (max-width:360px) { html body #price-example .neb .ne-formula { gap:8px !important; } }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5499,7 +5510,7 @@ html body #price-example .neb .ne-about .ne-about-ttl { display:inline-block !im
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:59</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 12:14</p>
     </form>
   </div>
   <script>
