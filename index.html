@@ -5330,11 +5330,15 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #price-example .pex-sub-text { line-height:1.7 !important;margin-bottom:24px !important; }
 /* 12/24 スマホ：セット内容の※と「遠近両用レンズとは」の左はし・横幅をそろえる */
 @media (max-width:640px) {
-  #price-example .ne-notes, #price-example .ne-about { width:300px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
+  #price-example .ne-notes { width:300px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
 }
 @media (min-width:641px) {
-  #price-example .ne-notes, #price-example .ne-about { width:600px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
+  #price-example .ne-notes { width:600px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
 }
+/* 12/24 「遠近両用レンズとは」は見出し＋1行にして中央ぞろえ（A案）・上の「さらに〜0円」とそろえる */
+html body #price-example .neb .ne-about { width:auto !important;max-width:100% !important;text-align:center !important;margin-top:14px !important; }
+html body #price-example .neb .ne-about .ne-about-ttl { display:inline-block !important;text-align:center !important; }
+@media (max-width:360px) { html body #price-example .neb .ne-about { font-size:14px !important;letter-spacing:0 !important; } }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5495,7 +5499,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:52</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:59</p>
     </form>
   </div>
   <script>
@@ -5702,7 +5706,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <p class="neb-sarani">さらに</p>
       <p class="ne-head"><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
       <p class="ne-zero">追加料金<span class="ne-zero-num">0</span><span class="ne-zero-yen">円</span></p>
-      <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>境目がなく遠くから手元まで<br class="br-sp">ほとんどの距離をカバーできる<br class="br-sp">便利なレンズです</p>
+      <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>遠くから手元まで1本で見えるレンズです</p>
     </div>
 
     <!-- 12/21 トリプルチャンス（作り直し）：回数の増え方 → 当たったクーポンの使い方 → ボタン -->
