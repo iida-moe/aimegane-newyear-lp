@@ -4248,6 +4248,9 @@ footer {
 @media (max-width:640px) {
   #fcta.ny-fc::before { height:14px;background-size:28px 14px;background-image:radial-gradient(circle at 50% 0, #fff 13.5px, transparent 14px); }
 }
+/* 12/24 画面の倍率によって、もこもこの上に赤い細線が出る→1px上に重ね、上のはしを白でふさぐ */
+#fcta.ny-fc { box-shadow:0 -1px 0 #fff; }
+#fcta.ny-fc::before { position:relative;top:-1px;box-shadow:0 -2px 0 #fff; }
 /* ===== 12/21 最終CTA：小さくシンプルに・「事前のWEB予約でWチャンス」を推す ===== */
 .ny-fc-card { max-width:460px;padding:36px 40px 30px;border-radius:28px;margin-top:clamp(56px,6vw,72px); }
 .ny-fc-date { font-size:14px;padding:4px 14px; }
@@ -5567,7 +5570,7 @@ html body #price-example .neb .ne-set-box .ne-notes li { white-space:normal !imp
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 17:05</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 17:12</p>
     </form>
   </div>
   <script>
