@@ -5304,6 +5304,22 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #deals .ny-dm-go { font-size:15px !important;margin-top:10px; }
 }
 @media (max-width:360px) { #deals .ny-deals-more a { font-size:21px !important;letter-spacing:.02em; } }
+/* 12/24 スマホ：※の注意書きを控えめに・矢印の下の空きをつめる */
+@media (max-width:640px) {
+  #deals .ny-happy-note { font-size:14px !important;color:rgba(255,255,255,.82) !important;line-height:1.7 !important; }
+  #deals > .sec { padding-bottom:0 !important; }
+}
+/* 12/24 PC：「さらに！事前のWEB予約で〜」も大きく */
+@media (min-width:641px) {
+  #deals .ny-deals-more a { font-size:30px !important;font-weight:900 !important;letter-spacing:.04em;gap:14px !important; }
+  #deals .ny-dm-pre { font-size:22px !important;padding:3px 16px !important;margin-right:16px !important;vertical-align:.15em !important; }
+  #deals .ny-deals-more a b { font-size:1.4em !important; }
+  #deals .ny-dm-go { font-size:17px !important; }
+  #deals .ny-deals-more { max-width:none !important; }
+  #deals .ny-dm-msg { white-space:nowrap; }
+  #deals > .sec { padding-bottom:16px !important; }
+}
+@media (min-width:641px) and (max-width:900px) { #deals .ny-deals-more a { font-size:24px !important; } }
 @media (min-width:700px) and (max-width:900px) {
   #deals .ny-happy { padding-right:160px !important;padding-left:28px !important; }
   #deals .ny-happy-slot { top:56%;right:34px;width:104px;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 4px 6px rgba(60,10,0,.18)); }
@@ -5461,7 +5477,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:58</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:18</p>
     </form>
   </div>
   <script>
@@ -5590,7 +5606,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <section id="deals">
   <div class="sec">
     <h2 class="st rv">スロットクーポン<em>内容</em></h2>
-    <p class="ny-deals-lead rv"><img class="ny-slot-ico" src="images/newyear_slot_240_220.svg" width="240" height="220" alt=""><span>期間中にご来店の方<span class="ny-deals-em">全員</span>が、<br class="br-sp">店頭のスロットに挑戦できます。</span></p>
+    <p class="ny-deals-lead rv"><img loading="lazy" class="ny-slot-ico" src="images/newyear_slot_240_220.svg" width="240" height="220" alt=""><span>期間中にご来店の方<span class="ny-deals-em">全員</span>が、<br class="br-sp">店頭のスロットに挑戦できます。</span></p>
     <div class="prize-list rv">
       <span class="ny-nolose" aria-hidden="true">ハズレ<br>なし！</span>
       <div class="prize-row prize-row-1st"><span class="prize-rank">1等</span><span class="prize-amount"><small>¥</small>5,500 <small>OFF</small></span></div>
@@ -5599,7 +5615,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <div class="prize-row prize-row-4th prize-row-last"><span class="prize-rank">4等</span><span class="prize-amount"><small>¥</small>550 <small>OFF</small></span></div>
     </div>
     <div class="ny-happy rv">
-      <img class="ny-happy-slot" src="images/newyear_slot_240_220.svg" width="240" height="220" alt="">
+      <img loading="lazy" class="ny-happy-slot" src="images/newyear_slot_240_220.svg" width="240" height="220" alt="">
       <p class="ny-happy-ttl">ここがうれしい！</p>
       <ul>
         <li><b>ご購入なし</b>でもスロット挑戦OK</li>
@@ -5622,9 +5638,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 
     <!-- 横長1枚カード -->
     <div class="pex-one rv">
-      <div class="pex-sp-img"><img src="images/price/price-card-megane.png" alt="メガネセット 1等（5,500円OFF）が当たったら 13,200円が7,700円"></div>
+      <div class="pex-sp-img"><img loading="lazy" src="images/price/price-card-megane.jpg" alt="メガネセット 1等（5,500円OFF）が当たったら 13,200円が7,700円"></div>
       <div class="pex-one-category">メガネ</div>
-      <div class="pex-one-photo"><img src="images/price/price-megane.png" alt="メガネ写真" style="object-position:center center;"><span class="pex-photo-note">※写真はイメージです</span></div>
+      <div class="pex-one-photo"><img loading="lazy" src="images/price/price-megane.jpg" alt="メガネ写真" style="object-position:center center;"><span class="pex-photo-note">※写真はイメージです</span></div>
       <div class="pex-one-body">
         <div class="pxs">
           <p class="pxs-before"><span class="pxs-lbl">セット価格</span><s>13,200円</s>（税込）</p>
@@ -5637,9 +5653,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 
     <!-- サングラス用カード -->
     <div class="pex-one rv" style="margin-top:clamp(16px,3vw,24px);">
-      <div class="pex-sp-img"><img src="images/price/price-card-SG.png" alt="サングラス 1等（5,500円OFF）が当たったら 11,000円が5,500円"></div>
+      <div class="pex-sp-img"><img loading="lazy" src="images/price/price-card-SG.jpg" alt="サングラス 1等（5,500円OFF）が当たったら 11,000円が5,500円"></div>
       <div class="pex-one-category">サングラス</div>
-      <div class="pex-one-photo"><img src="images/price/price-SG.png" alt="サングラス写真"><span class="pex-photo-note">※写真はイメージです</span></div>
+      <div class="pex-one-photo"><img loading="lazy" src="images/price/price-SG.jpg" alt="サングラス写真"><span class="pex-photo-note">※写真はイメージです</span></div>
       <div class="pex-one-body">
         <div class="pxs">
           <p class="pxs-before"><span class="pxs-lbl">通常価格</span><s>11,000円</s>（税込）</p>
@@ -5653,11 +5669,11 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     <div class="neb rv">
       <p class="ne-label">セット価格に含まれるもの</p>
       <div class="ne-formula">
-        <div class="ne-item"><img src="images/logo/megane-crop.png" alt="" class="ne-icon ne-icon-megane"><span>フレーム</span></div>
+        <div class="ne-item"><img loading="lazy" src="images/logo/megane-crop.png" alt="" class="ne-icon ne-icon-megane"><span>フレーム</span></div>
         <span class="ne-plus" aria-hidden="true"></span>
-        <div class="ne-item"><img src="images/logo/rennzu-crop.png" alt="" class="ne-icon ne-icon-lens"><span>標準レンズ</span></div>
+        <div class="ne-item"><img loading="lazy" src="images/logo/rennzu-crop.png" alt="" class="ne-icon ne-icon-lens"><span>標準レンズ</span></div>
         <span class="ne-plus" aria-hidden="true"></span>
-        <div class="ne-item"><img src="images/logo/hosho-line.svg" alt="" class="ne-icon ne-icon-hosho"><span>保証</span></div>
+        <div class="ne-item"><img loading="lazy" src="images/logo/hosho-line.svg" alt="" class="ne-icon ne-icon-hosho"><span>保証</span></div>
         <span class="ne-eq" aria-hidden="true">＝</span>
         <span class="neb-set">セット<br>価格</span>
       </div>
@@ -5699,7 +5715,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       </ol>
       <p class="tc-line-note">※3回目は、アイメガネ公式LINEに<br class="br-sp"><b>新規でおともだち登録</b>された方が対象です<br>（すでに登録済みの方は対象外）</p>
 
-      <p class="tc-div" aria-hidden="true"><img src="images/newyear_tsubaki-fv_160_130.svg" alt=""></p>
+      <p class="tc-div" aria-hidden="true"><img loading="lazy" src="images/newyear_tsubaki-fv_160_130.svg" alt=""></p>
       <p class="tc-sub">当たったクーポンの使い方</p>
       <div class="tc-use">
         <div class="tc-use-card">
@@ -5732,7 +5748,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
     <div class="howto-cards">
 
       <div class="howto-card rv">
-        <div class="howto-card-photo"><img src="images/step/step1-visit.png" alt="店舗に来店する女性"></div>
+        <div class="howto-card-photo"><img loading="lazy" src="images/step/step1-visit.jpg" alt="店舗に来店する女性"></div>
         <div class="howto-card-text">
           <div class="howto-step-num">STEP 1</div>
           <p class="howto-desc"><span class="howto-hl">NEW YEARフェア期間中</span>に<br>アイメガネ各店舗へ<span class="howto-hl">ご来店</span></p>
@@ -5741,7 +5757,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       </div>
 
       <div class="howto-card rv">
-        <div class="howto-card-photo"><img src="images/step/step2-slot.png" alt="スタッフがスロットを案内"></div>
+        <div class="howto-card-photo"><img loading="lazy" src="images/step/step2-slot.jpg" alt="スタッフがスロットを案内"></div>
         <div class="howto-card-text">
           <div class="howto-step-num">STEP 2</div>
           <p class="howto-desc">店頭で<span class="howto-hl">スロットに挑戦</span></p>
@@ -5751,7 +5767,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       </div>
 
       <div class="howto-card rv">
-        <div class="howto-card-photo"><img src="images/step/step3-checkout.png" alt="お会計時にクーポンを提示"></div>
+        <div class="howto-card-photo"><img loading="lazy" src="images/step/step3-checkout.jpg" alt="お会計時にクーポンを提示"></div>
         <div class="howto-card-text">
           <div class="howto-step-num">STEP 3</div>
           <p class="howto-desc"><span class="howto-hl">お会計時にクーポン</span>を提示して<br>お得にご購入</p>
@@ -5847,7 +5863,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 <footer>
   <div class="footer-inner">
     <div class="footer-col footer-brand">
-      <img src="images/hero/aimegane_yoko_2.jpg" alt="アイメガネ" class="footer-logo">
+      <img loading="lazy" src="images/hero/aimegane_yoko_2.jpg" alt="アイメガネ" class="footer-logo">
       <p class="footer-company">アイジャパン株式会社</p>
       <p class="footer-address">〒331-0812<br>埼玉県さいたま市北区宮原町1丁目505番地1</p>
     </div>
