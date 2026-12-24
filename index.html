@@ -5397,6 +5397,14 @@ html body #price-example .neb .ne-about .ne-about-ttl { display:inline !importan
 html body #price-example .neb .ne-about { margin-top:0 !important; }
 html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
 @media (max-width:640px) { html body #price-example .neb .ne-hz .ne-zero { margin-bottom:16px !important; } html body #price-example .neb .ne-colon { display:none !important; } }
+/* 12/24 セット内容の※：スマホだけ短い文にして2行に（PCは元の文） */
+#price-example .ne-n-sp { display:none; }
+@media (max-width:640px) {
+  #price-example .ne-n-pc { display:none; }
+  #price-example .ne-n-sp { display:inline; }
+  html body #price-example .neb .ne-set-box .ne-notes li { white-space:nowrap; }
+}
+@media (max-width:360px) { html body #price-example .neb .ne-set-box .ne-notes li { font-size:12.5px !important;letter-spacing:0 !important; } }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5557,7 +5565,7 @@ html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 15:39</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 16:01</p>
     </form>
   </div>
   <script>
@@ -5758,8 +5766,8 @@ html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
         <span class="neb-set">セット<br>価格</span>
       </div>
       <ul class="ne-notes">
-        <li>標準レンズは遠用・近用・遠近・中近・<br class="br-sp">近々・アシストすべて対象</li>
-        <li>超薄型・コーティング・レンズの<br class="br-sp">グレード変更等は別途料金</li>
+        <li><span class="ne-n-pc">標準レンズは遠用・近用・遠近・中近・近々・アシストすべて対象</span><span class="ne-n-sp">遠近・中近などすべての標準レンズが対象</span></li>
+        <li><span class="ne-n-pc">超薄型・コーティング・レンズのグレード変更等は別途料金</span><span class="ne-n-sp">超薄型・コーティング等の変更は別途料金</span></li>
       </ul>
       </div>
       <div class="neb-mizuhiki" aria-hidden="true"><span></span><span class="ne-fl"></span><span></span></div>
