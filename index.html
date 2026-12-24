@@ -5286,7 +5286,16 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 }
 @media (max-width:640px) {
   #deals .ny-happy-slot { top:10px;right:10px;width:44px; }
+  /* 12/24 見出しの線にぶつかる→3つ目の項目の右の空き（右下）に・少し大きく（B案） */
+  #deals .ny-happy-slot { top:auto !important;bottom:12px !important;right:12px !important;width:68px !important;transform:rotate(10deg) !important; }
+  #deals .ny-happy li:last-child { padding-right:72px !important; }
 }
+@media (max-width:360px) {
+  #deals .ny-happy li { font-size:14px !important;letter-spacing:0 !important; }
+  #deals .ny-happy-slot { width:56px !important;right:8px !important; }
+  #deals .ny-happy li:last-child { padding-right:56px !important; }
+}
+@media (max-width:340px) { #deals .ny-happy li { font-size:13px !important;padding-left:34px !important; } }
 @media (min-width:700px) and (max-width:900px) {
   #deals .ny-happy { padding-right:160px !important;padding-left:28px !important; }
   #deals .ny-happy-slot { top:56%;right:34px;width:104px;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 4px 6px rgba(60,10,0,.18)); }
@@ -5444,7 +5453,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:47</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:53</p>
     </form>
   </div>
   <script>
