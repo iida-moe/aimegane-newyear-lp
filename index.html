@@ -5350,6 +5350,15 @@ html body #price-example .neb .ne-eq { margin:0 -4px !important;align-self:cente
 html body #price-example .neb .neb-set { margin:0 0 0 2px !important;align-self:center !important; }
 @media (max-width:640px) { html body #price-example .neb .ne-formula { gap:12px !important;padding-bottom:28px !important; } }
 @media (max-width:360px) { html body #price-example .neb .ne-formula { gap:8px !important; } }
+/* 12/24 「さらに」をリボン→白地に赤ふちの丸い吹き出し「さらに！」にして、見出しの左上にそえる */
+html body #price-example .neb .ne-head { position:relative !important;display:table !important;margin-left:auto !important;margin-right:auto !important;margin-top:48px !important; }
+html body #price-example .neb .neb-sarani { position:absolute !important;left:-60px !important;top:-58px !important;display:flex !important;align-items:center !important;justify-content:center !important;width:70px !important;height:70px !important;padding:0 !important;margin:0 !important;border-radius:50% !important;clip-path:none !important;background:#fff !important;color:#E3231B !important;border:2.5px solid #E3231B !important;box-sizing:border-box !important;font-family:'Noto Sans JP',sans-serif !important;font-size:15px !important;font-weight:900 !important;letter-spacing:0 !important;line-height:1 !important;transform:rotate(-12deg) !important;z-index:2 !important;box-shadow:none !important; }
+html body #price-example .neb .neb-sarani::before { display:none !important; }
+html body #price-example .neb .neb-sarani::after { content:"" !important;position:absolute !important;display:block !important;width:13px !important;height:13px !important;background:#fff !important;border-style:solid !important;border-color:#E3231B !important;border-width:0 2.5px 2.5px 0 !important;right:5px !important;bottom:1px !important;transform:rotate(25deg) skew(8deg,8deg) !important;border-radius:0 0 3px 0 !important;clip-path:none !important; }
+@media (max-width:640px) {
+  html body #price-example .neb .ne-head { margin-top:44px !important; }
+  html body #price-example .neb .neb-sarani { left:-30px !important;top:-52px !important;width:58px !important;height:58px !important;font-size:13px !important; }
+}
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5510,7 +5519,7 @@ html body #price-example .neb .neb-set { margin:0 0 0 2px !important;align-self:
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 12:14</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 12:34</p>
     </form>
   </div>
   <script>
@@ -5714,8 +5723,7 @@ html body #price-example .neb .neb-set { margin:0 0 0 2px !important;align-self:
         <li>超薄型・コーティング・レンズの<br class="br-sp">グレード変更等は別途料金</li>
       </ul>
       <div class="neb-mizuhiki" aria-hidden="true"><span></span><span class="ne-fl"></span><span></span></div>
-      <p class="neb-sarani">さらに</p>
-      <p class="ne-head"><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
+      <p class="ne-head"><span class="neb-sarani">さらに！</span><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
       <p class="ne-zero">追加料金<span class="ne-zero-num">0</span><span class="ne-zero-yen">円</span></p>
       <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>遠くから手元まで1本で見えるレンズです</p>
     </div>
