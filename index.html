@@ -5320,6 +5320,12 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #deals > .sec { padding-bottom:16px !important; }
 }
 @media (min-width:641px) and (max-width:900px) { #deals .ny-deals-more a { font-size:24px !important; } }
+/* 12/24 スマホ：1行目を少し小さくして「最大3回」を目立たせる */
+@media (max-width:640px) { #deals .ny-dm-l1 { font-size:20px; } }
+@media (max-width:360px) { #deals .ny-dm-l1 { font-size:18px; } }
+/* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
+#price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
+@media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
 @media (min-width:700px) and (max-width:900px) {
   #deals .ny-happy { padding-right:160px !important;padding-left:28px !important; }
   #deals .ny-happy-slot { top:56%;right:34px;width:104px;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 4px 6px rgba(60,10,0,.18)); }
@@ -5477,7 +5483,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:18</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:20</p>
     </form>
   </div>
   <script>
@@ -5624,7 +5630,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       </ul>
     </div>
     <p class="ny-happy-note">※対象：メガネ・サングラス・コンタクト・<br class="br-sp">補聴器・アクセサリー<br>※クーポン有効期限：2027年2月19日（金）まで</p>
-    <p class="ny-deals-more rv"><a href="#triple"><span class="ny-dm-msg"><span class="ny-dm-pre">さらに！</span>事前のWEB予約で<br class="br-sp">スロットが<b>最大3回</b>に</span><span class="ny-dm-go">くわしくはこちら</span></a></p>
+    <p class="ny-deals-more rv"><a href="#triple"><span class="ny-dm-msg"><span class="ny-dm-pre">さらに！</span><span class="ny-dm-l1">事前のWEB予約で</span><br class="br-sp">スロットが<b>最大3回</b>に</span><span class="ny-dm-go">くわしくはこちら</span></a></p>
   </div>
 </section>
 
