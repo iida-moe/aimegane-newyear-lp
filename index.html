@@ -4249,8 +4249,17 @@ footer {
   #fcta.ny-fc::before { height:14px;background-size:28px 14px;background-image:radial-gradient(circle at 50% 0, #fff 13.5px, transparent 14px); }
 }
 /* 12/24 画面の倍率によって、もこもこの上に赤い細線が出る→1px上に重ね、上のはしを白でふさぐ */
-#fcta.ny-fc { box-shadow:0 -1px 0 #fff; }
-#fcta.ny-fc::before { position:relative;top:-1px;box-shadow:0 -2px 0 #fff; }
+#fcta.ny-fc::before { position:relative;height:25px;margin-top:-3px !important;
+  background:linear-gradient(#fff,#fff) 0 0/100% 4px no-repeat, radial-gradient(circle at 50% 0, #fff 21px, transparent 21.5px) 0 3px/44px 22px repeat-x !important; }
+@media (max-width:640px) {
+  #fcta.ny-fc::before { height:17px;background:linear-gradient(#fff,#fff) 0 0/100% 4px no-repeat, radial-gradient(circle at 50% 0, #fff 13.5px, transparent 14px) 0 3px/28px 14px repeat-x !important; }
+}
+#shop-search { position:relative;z-index:2;overflow:visible !important; }
+#shop-search::after { content:"";position:absolute;left:0;right:0;bottom:-3px;height:5px;background:#fff;pointer-events:none; }
+/* 12/24 クーポン内容の下のもこもこ：切り抜き（mask）だと倍率によって下に赤い細線→切り抜きをやめ、白い形を上に重ねる */
+#deals { -webkit-mask:none !important;mask:none !important; }
+#deals::before { content:"";position:absolute;left:0;right:0;bottom:-1px;top:auto;height:29px;z-index:1;pointer-events:none;
+  background:linear-gradient(#fff,#fff) 0 100%/100% 3px no-repeat, radial-gradient(circle at 50% 0, transparent 21px, #fff 21.6px) 0 0/40px 28px repeat-x; }
 /* ===== 12/21 最終CTA：小さくシンプルに・「事前のWEB予約でWチャンス」を推す ===== */
 .ny-fc-card { max-width:460px;padding:36px 40px 30px;border-radius:28px;margin-top:clamp(56px,6vw,72px); }
 .ny-fc-date { font-size:14px;padding:4px 14px; }
@@ -5570,7 +5579,7 @@ html body #price-example .neb .ne-set-box .ne-notes li { white-space:normal !imp
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 17:12</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 17:19</p>
     </form>
   </div>
   <script>
