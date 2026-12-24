@@ -5323,6 +5323,9 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 /* 12/24 スマホ：1行目を少し小さくして「最大3回」を目立たせる */
 @media (max-width:640px) { #deals .ny-dm-l1 { font-size:20px; } }
 @media (max-width:360px) { #deals .ny-dm-l1 { font-size:18px; } }
+/* 12/24 赤い波の下の端に、拡大率が100%でない画面だけうすい赤の線が出る→白い細い帯でかくす（波の下から3px下） */
+#price-example { position:relative; }
+#price-example::before { display:block !important;content:"" !important;position:absolute !important;left:0 !important;right:0 !important;top:24px !important;bottom:auto !important;height:6px !important;background:#fff !important;z-index:2 !important;transform:none !important;-webkit-mask:none !important;mask:none !important;pointer-events:none; }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5483,7 +5486,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:28</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:33</p>
     </form>
   </div>
   <script>
