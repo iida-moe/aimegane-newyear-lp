@@ -5402,8 +5402,10 @@ html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
 @media (max-width:640px) {
   #price-example .ne-n-pc { display:none; }
   #price-example .ne-n-sp { display:inline; }
-  html body #price-example .neb .ne-set-box .ne-notes li { white-space:nowrap; }
 }
+/* 12/24 文字を大きくする設定のスマホで、※が広がって図ごと左右にはみ出していた→※は折り返しOK・箱は画面の幅まで */
+html body #price-example .neb .ne-set-box { display:block !important;width:fit-content !important;max-width:100% !important; }
+html body #price-example .neb .ne-set-box .ne-notes li { white-space:normal !important; }
 @media (max-width:360px) { html body #price-example .neb .ne-set-box .ne-notes li { font-size:12.5px !important;letter-spacing:0 !important; } }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
@@ -5565,7 +5567,7 @@ html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 16:01</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 17:05</p>
     </form>
   </div>
   <script>
