@@ -5392,6 +5392,11 @@ html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
   html body #price-example .neb { margin-top:48px !important; }
   html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
 }
+/* 12/24 「遠近両用レンズとは」を赤→こげ茶にして説明と1行に（スマホは2行）・0円の下をつめる */
+html body #price-example .neb .ne-about .ne-about-ttl { display:inline !important;color:#3A2A20 !important;font-weight:700 !important;font-size:inherit !important;margin:0 !important; }
+html body #price-example .neb .ne-about { margin-top:0 !important; }
+html body #price-example .neb .ne-hz .ne-zero { margin-bottom:20px !important; }
+@media (max-width:640px) { html body #price-example .neb .ne-hz .ne-zero { margin-bottom:16px !important; } html body #price-example .neb .ne-colon { display:none !important; } }
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5552,7 +5557,7 @@ html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 15:25</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 15:39</p>
     </form>
   </div>
   <script>
@@ -5762,7 +5767,7 @@ html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
       <p class="ne-head"><span class="neb-sarani">さらに！</span><span class="ne-head-big">遠近両用レンズ</span>にしても</p>
       <p class="ne-zero">追加料金<span class="ne-zero-num">0</span><span class="ne-zero-yen">円</span></p>
       </div>
-      <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは</span><br>遠くから手元まで1本で見えるレンズです</p>
+      <p class="ne-about"><span class="ne-about-ttl">遠近両用レンズとは<span class="ne-colon">：</span></span><br class="br-sp">遠くから手元まで1本で見えるレンズです</p>
     </div>
 
     <!-- 12/21 トリプルチャンス（作り直し）：回数の増え方 → 当たったクーポンの使い方 → ボタン -->
