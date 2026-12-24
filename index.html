@@ -5390,6 +5390,8 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 /* ボタン下の一文：両はしの棒をなくし「トリプルチャンス！」に */
 #price-example .tc-btn-sub::before, #price-example .tc-btn-sub::after { content:none !important;display:none !important; }
 #price-example .tc-btn-sub { display:block !important;text-align:center;line-height:1.6; }
+/* 12/24 スマホ：クーポン内容の見出し下のスロットのイラストは外す（Iさん「ここにあるの変」） */
+@media (max-width:640px) { #deals .ny-slot-ico { display:none !important; } }
 /* 12/23 参加方法：3枚のカードを同じ高さに（いちばん高いSTEP2にそろえる・文字は上下の真ん中） */
 @media (min-width:641px) {
   #howto .howto-cards { display:grid !important;grid-auto-rows:1fr; }
@@ -5435,7 +5437,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:28</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:30</p>
     </form>
   </div>
   <script>
