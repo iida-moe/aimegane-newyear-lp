@@ -5296,6 +5296,14 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
   #deals .ny-happy li:last-child { padding-right:56px !important; }
 }
 @media (max-width:340px) { #deals .ny-happy li { font-size:13px !important;padding-left:34px !important; } }
+/* 12/24 スマホ：「さらに！事前のWEB予約で〜」が小さくインパクトがない→1まわり大きく太く（A案） */
+@media (max-width:640px) {
+  #deals .ny-deals-more a { font-size:24px !important;font-weight:900 !important;line-height:1.5 !important;letter-spacing:.04em; }
+  #deals .ny-dm-pre { font-size:17px !important;padding:3px 14px !important;margin-bottom:12px !important; }
+  #deals .ny-deals-more a b { font-size:1.45em !important; }
+  #deals .ny-dm-go { font-size:15px !important;margin-top:10px; }
+}
+@media (max-width:360px) { #deals .ny-deals-more a { font-size:21px !important;letter-spacing:.02em; } }
 @media (min-width:700px) and (max-width:900px) {
   #deals .ny-happy { padding-right:160px !important;padding-left:28px !important; }
   #deals .ny-happy-slot { top:56%;right:34px;width:104px;transform:translateY(-50%) rotate(10deg);filter:drop-shadow(0 4px 6px rgba(60,10,0,.18)); }
@@ -5453,7 +5461,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:53</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 10:58</p>
     </form>
   </div>
   <script>
