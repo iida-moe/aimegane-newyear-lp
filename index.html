@@ -5328,6 +5328,13 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
 #price-example::before { display:block !important;content:"" !important;position:absolute !important;left:0 !important;right:0 !important;top:24px !important;bottom:auto !important;height:6px !important;background:#fff !important;z-index:2 !important;transform:none !important;-webkit-mask:none !important;mask:none !important;pointer-events:none; }
 /* 12/24 「クーポンが使えるもの」はスロットの※と重複するので削除→説明文の下をあける */
 #price-example .pex-sub-text { line-height:1.7 !important;margin-bottom:24px !important; }
+/* 12/24 スマホ：セット内容の※と「遠近両用レンズとは」の左はし・横幅をそろえる */
+@media (max-width:640px) {
+  #price-example .ne-notes, #price-example .ne-about { width:300px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
+}
+@media (min-width:641px) {
+  #price-example .ne-notes, #price-example .ne-about { width:600px !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important;box-sizing:border-box !important;padding-left:0 !important;padding-right:0 !important;text-align:left !important; }
+}
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5488,7 +5495,7 @@ body :is(h1,h2,h3,h4,p,span,a,b,em,strong,i,li,small,div,button,label,dt,dd,th,t
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:37</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 11:52</p>
     </form>
   </div>
   <script>
