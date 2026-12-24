@@ -70,11 +70,11 @@ function renderShops(list){
       <p class="shop-card-addr">${s.addr}</p>
       ${s.distanceKm!=null?`<p class="shop-card-distance">お住まいから約 <strong>${s.distanceKm.toFixed(1)} km</strong></p>`:''}
       <div class="shop-card-btns">
-        <a href="${s.web}" target="_blank" rel="noopener" class="shop-btn-web">
+        <a href="${s.web}" target="_blank" rel="noopener" class="shop-btn-web" data-cta-location="store_web">
           <span class="shop-btn-web-main">WEB予約</span>
           <span class="shop-btn-w-badge"><span class="shop-btn-w-initial">W</span>チャンス！</span>
         </a>
-        <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-btn-tel">電話予約</a>
+        <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-btn-tel" data-cta-location="store_tel">電話予約</a>
       </div>
     </div>
   `).join('');
@@ -90,11 +90,11 @@ function renderHeroShop(s,userZip){
         <p class="shop-hero-addr">${s.addr}</p>
         ${s.distanceKm!=null?`<p class="shop-hero-distance">お住まいから約 <strong>${s.distanceKm.toFixed(1)} km</strong></p>`:''}
         <div class="shop-hero-btns">
-          <a href="${s.web}" target="_blank" rel="noopener" class="shop-hero-btn shop-hero-btn-web">
+          <a href="${s.web}" target="_blank" rel="noopener" class="shop-hero-btn shop-hero-btn-web" data-cta-location="store_web">
             <span class="shop-btn-web-main">WEB予約</span>
             <span class="shop-btn-w-badge"><span class="shop-btn-w-initial">W</span>チャンス！</span>
           </a>
-          <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-hero-btn shop-hero-btn-tel">電話予約</a>
+          <a href="tel:${s.tel.replace(/-/g,'')}" class="shop-hero-btn shop-hero-btn-tel" data-cta-location="store_tel">電話予約</a>
         </div>
       </div>
     </div>
@@ -112,7 +112,7 @@ function showInitialShops(){
     <div class="shop-more-wrap">
       <div class="shop-more-list-outer">
         <div class="shop-more-list" id="shopMoreList">${renderShops(rest)}</div>
-        <div class="shop-back-rail" id="shopBackRail"><a href="#shop-search" class="shop-back-top"><span class="shop-back-arrows">«</span>検索に戻る</a></div>
+        <div class="shop-back-rail" id="shopBackRail"><a href="#shop-search" class="shop-back-top" data-cta-location="back_to_search"><span class="shop-back-arrows">«</span>検索に戻る</a></div>
       </div>
       <button type="button" class="shop-more-btn" id="shopMoreBtn" onclick="toggleMoreShops()">
         <span class="shop-more-btn-text">もっと見る</span>
