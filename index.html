@@ -5385,6 +5385,13 @@ html body #price-example .neb .ne-hz .ne-zero-num { margin-left:auto !important;
 @media (min-width:641px) and (max-width:900px) { html body #price-example .neb .ne-hz .ne-zero { font-size:36px !important; } }
 @media (max-width:640px) { html body #price-example .neb .ne-hz .ne-zero { font-size:35px !important; } }
 html body #price-example .neb .ne-set-box .neb-set { text-align:center !important; }
+/* 12/24 間の取り方：カード→セット内容を広げる（PC48→80・スマホ32→56）／※→さらに！をつめる（PC76→56・スマホ56→44） */
+html body #price-example .neb { margin-top:72px !important; }
+html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
+@media (max-width:640px) {
+  html body #price-example .neb { margin-top:48px !important; }
+  html body #price-example .neb .ne-hz .ne-head { margin-top:16px !important; }
+}
 /* 12/24 価格例カードの「メガネ」「サングラス」を大きく */
 #price-example .pex-one-category { font-size:23px !important;font-weight:800 !important; }
 @media (max-width:640px) { #price-example .pex-one-category { font-size:20px !important; } }
@@ -5545,7 +5552,7 @@ html body #price-example .neb .ne-set-box .neb-set { text-align:center !importan
       <input type="password" id="preview-gate-input" class="preview-gate-input" autocomplete="off">
       <button type="submit" class="preview-gate-button">開く</button>
       <p id="preview-gate-error" class="preview-gate-error" style="display:none;">パスワードが違います</p>
-      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 14:51</p>
+      <p style="margin:14px 0 0;font-size:11px;color:#999;">更新：12/24 15:25</p>
     </form>
   </div>
   <script>
